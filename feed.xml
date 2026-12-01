@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>PM Pulse — Tue Dec 1</title>
+      <description>PM Pulse: The PM Pulse 099</description>
+      <pubDate>Tue, 01 Dec 2026 10:57:16 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-01-pm-pulse</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-01-pm-pulse.mp3" length="5548556" type="audio/mpeg"/>
+      <itunes:duration>00:11:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Morning: Punchbowl AM + Inside Congress — Tue Dec 1</title>
       <description>Punchbowl AM: Schumer, CVH and what it means for the lame duck / Inside Congress: Schumer vs. Van Hollen comes to a head</description>
       <pubDate>Tue, 01 Dec 2026 10:10:27 GMT</pubDate>

@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-01-pm-pulse",
+  "title": "PM Pulse — Tue Dec 1",
+  "description": "PM Pulse: The PM Pulse 099",
+  "path": "episodes/nlpod-2026-12-01-pm-pulse.mp3",
+  "length": 5548556,
+  "duration": "00:11:34",
+  "seconds": 694,
+  "pubDate": "Tue, 01 Dec 2026 10:57:16 GMT",
+  "published_utc": "2026-12-01T10:57:16.413481+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-01-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 1",
   "description": "Punchbowl AM: Schumer, CVH and what it means for the lame duck / Inside Congress: Schumer vs. Van Hollen comes to a head",
