@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-02-pm-pulse",
+  "title": "PM Pulse — Wed Dec 2",
+  "description": "PM Pulse: The PM Pulse 100",
+  "path": "episodes/nlpod-2026-12-02-pm-pulse.mp3",
+  "length": 4547660,
+  "duration": "00:09:28",
+  "seconds": 568,
+  "pubDate": "Wed, 02 Dec 2026 11:00:58 GMT",
+  "published_utc": "2026-12-02T11:00:58.421757+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-02-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Wed Dec 2",
   "description": "Punchbowl AM: Now Schumer has a real challenge on his hands / Inside Congress: Senators get serious on Iran war curbs",
@@ -548,16 +559,5 @@
   "seconds": 626,
   "pubDate": "Wed, 18 Nov 2026 11:13:14 GMT",
   "published_utc": "2026-11-18T11:13:14.063177+00:00"
- },
- {
-  "guid": "nlpod-2026-11-18-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Wed Nov 18",
-  "description": "Punchbowl AM: Is the government shutting down? / Inside Congress: Robert Garcia makes his target list",
-  "path": "episodes/nlpod-2026-11-18-morning.mp3",
-  "length": 11388652,
-  "duration": "00:23:44",
-  "seconds": 1424,
-  "pubDate": "Wed, 18 Nov 2026 10:09:35 GMT",
-  "published_utc": "2026-11-18T10:09:35.778797+00:00"
  }
 ]
