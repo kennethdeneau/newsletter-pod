@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-02-playbook-pm",
+  "title": "Playbook PM — Wed Dec 2",
+  "description": "Playbook PM: Abundance ups the ante",
+  "path": "episodes/nlpod-2026-12-02-playbook-pm.mp3",
+  "length": 4291727,
+  "duration": "00:08:56",
+  "seconds": 536,
+  "pubDate": "Wed, 02 Dec 2026 18:39:58 GMT",
+  "published_utc": "2026-12-02T18:39:58.591258+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-02-pb-midday",
   "title": "Punchbowl Midday — Wed Dec 2",
   "description": "Punchbowl Midday: Jensen is back",
@@ -548,27 +559,5 @@
   "seconds": 597,
   "pubDate": "Wed, 18 Nov 2026 19:51:14 GMT",
   "published_utc": "2026-11-18T19:51:14.422045+00:00"
- },
- {
-  "guid": "nlpod-2026-11-18-playbook-pm",
-  "title": "Playbook PM — Wed Nov 18",
-  "description": "Playbook PM: White House swats back at Garcia",
-  "path": "episodes/nlpod-2026-11-18-playbook-pm.mp3",
-  "length": 3871824,
-  "duration": "00:08:04",
-  "seconds": 484,
-  "pubDate": "Wed, 18 Nov 2026 18:35:01 GMT",
-  "published_utc": "2026-11-18T18:35:01.041934+00:00"
- },
- {
-  "guid": "nlpod-2026-11-18-pb-midday",
-  "title": "Punchbowl Midday — Wed Nov 18",
-  "description": "Punchbowl Midday: It’s Jeffries",
-  "path": "episodes/nlpod-2026-11-18-pb-midday.mp3",
-  "length": 4004885,
-  "duration": "00:08:21",
-  "seconds": 501,
-  "pubDate": "Wed, 18 Nov 2026 18:15:50 GMT",
-  "published_utc": "2026-11-18T18:15:50.461253+00:00"
  }
 ]
