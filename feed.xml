@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Morning: Punchbowl AM + Inside Congress — Wed Dec 2</title>
+      <description>Punchbowl AM: Now Schumer has a real challenge on his hands / Inside Congress: Senators get serious on Iran war curbs</description>
+      <pubDate>Wed, 02 Dec 2026 10:04:50 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-02-morning</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-02-morning.mp3" length="12305451" type="audio/mpeg"/>
+      <itunes:duration>00:25:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl PM — Tue Dec 1</title>
       <description>Punchbowl PM: Permitting reform heads to Trump’s desk</description>
       <pubDate>Wed, 02 Dec 2026 09:50:07 GMT</pubDate>
