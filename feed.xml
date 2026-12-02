@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl PM — Tue Dec 1</title>
+      <description>Punchbowl PM: Permitting reform heads to Trump’s desk</description>
+      <pubDate>Wed, 02 Dec 2026 09:50:07 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-01-pb-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-01-pb-pm.mp3" length="6363216" type="audio/mpeg"/>
+      <itunes:duration>00:13:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook PM — Tue Dec 1</title>
       <description>Playbook PM: Huang mounts his defense on the Hill</description>
       <pubDate>Wed, 02 Dec 2026 09:49:31 GMT</pubDate>
