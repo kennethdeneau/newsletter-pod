@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Wed Dec 2</title>
+      <description>Playbook AM: Huang’s ‘most dangerous’ Hill adversaries</description>
+      <pubDate>Wed, 02 Dec 2026 11:09:44 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-02-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-02-playbook-am.mp3" length="6829007" type="audio/mpeg"/>
+      <itunes:duration>00:14:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Wed Dec 2</title>
       <description>PM Pulse: The PM Pulse 100</description>
       <pubDate>Wed, 02 Dec 2026 11:00:58 GMT</pubDate>
