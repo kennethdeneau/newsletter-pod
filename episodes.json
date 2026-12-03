@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-03-pm-pulse",
+  "title": "PM Pulse — Thu Dec 3",
+  "description": "PM Pulse: The PM Pulse 101",
+  "path": "episodes/nlpod-2026-12-03-pm-pulse.mp3",
+  "length": 4870220,
+  "duration": "00:10:09",
+  "seconds": 609,
+  "pubDate": "Thu, 03 Dec 2026 10:59:39 GMT",
+  "published_utc": "2026-12-03T10:59:39.712493+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-03-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Thu Dec 3",
   "description": "Punchbowl AM: Jensen’s Senate gauntlet / Inside Congress: Huang’s Hill grilling is just beginning",
@@ -526,16 +537,5 @@
   "seconds": 418,
   "pubDate": "Thu, 19 Nov 2026 11:00:24 GMT",
   "published_utc": "2026-11-19T11:00:24.842337+00:00"
- },
- {
-  "guid": "nlpod-2026-11-19-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Thu Nov 19",
-  "description": "Punchbowl AM: Jeffries on the verge / Inside Congress: GOP trifecta sputters into final days",
-  "path": "episodes/nlpod-2026-11-19-morning.mp3",
-  "length": 12648364,
-  "duration": "00:26:21",
-  "seconds": 1581,
-  "pubDate": "Thu, 19 Nov 2026 10:22:06 GMT",
-  "published_utc": "2026-11-19T10:22:06.264042+00:00"
  }
 ]
