@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Morning: Punchbowl AM + Inside Congress — Thu Dec 3</title>
+      <description>Punchbowl AM: Jensen’s Senate gauntlet / Inside Congress: Huang’s Hill grilling is just beginning</description>
+      <pubDate>Thu, 03 Dec 2026 10:11:38 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-03-morning</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-03-morning.mp3" length="10864107" type="audio/mpeg"/>
+      <itunes:duration>00:22:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl PM — Wed Dec 2</title>
       <description>Punchbowl PM: A funding deal is coming together</description>
       <pubDate>Thu, 03 Dec 2026 09:48:08 GMT</pubDate>
