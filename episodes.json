@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-04-pb-midday",
+  "title": "Punchbowl Midday — Fri Dec 4",
+  "description": "Punchbowl Midday: The dueling GOP stock bills",
+  "path": "episodes/nlpod-2026-12-04-pb-midday.mp3",
+  "length": 4632148,
+  "duration": "00:09:39",
+  "seconds": 579,
+  "pubDate": "Fri, 04 Dec 2026 18:42:30 GMT",
+  "published_utc": "2026-12-04T18:42:30.116513+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-04-playbook-am",
   "title": "Playbook AM — Fri Dec 4",
   "description": "Playbook AM: Vance gets veeped",
@@ -515,27 +526,5 @@
   "seconds": 577,
   "pubDate": "Fri, 20 Nov 2026 22:17:51 GMT",
   "published_utc": "2026-11-20T22:17:51.808202+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-pb-midday",
-  "title": "Punchbowl Midday — Fri Nov 20",
-  "description": "Punchbowl Midday: Senate Dems begin to draw Iran red line",
-  "path": "episodes/nlpod-2026-11-20-pb-midday.mp3",
-  "length": 5835605,
-  "duration": "00:12:09",
-  "seconds": 729,
-  "pubDate": "Fri, 20 Nov 2026 18:37:37 GMT",
-  "published_utc": "2026-11-20T18:37:37.917857+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-playbook-am",
-  "title": "Playbook AM — Fri Nov 20",
-  "description": "Playbook AM: Governors eye a comeback",
-  "path": "episodes/nlpod-2026-11-20-playbook-am.mp3",
-  "length": 5645904,
-  "duration": "00:11:46",
-  "seconds": 706,
-  "pubDate": "Fri, 20 Nov 2026 11:19:52 GMT",
-  "published_utc": "2026-11-20T11:19:52.978531+00:00"
  }
 ]

@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl Midday — Fri Dec 4</title>
+      <description>Punchbowl Midday: The dueling GOP stock bills</description>
+      <pubDate>Fri, 04 Dec 2026 18:42:30 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-04-pb-midday</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-04-pb-midday.mp3" length="4632148" type="audio/mpeg"/>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook AM — Fri Dec 4</title>
       <description>Playbook AM: Vance gets veeped</description>
       <pubDate>Fri, 04 Dec 2026 11:12:58 GMT</pubDate>
@@ -440,24 +449,6 @@
       <guid isPermaLink="false">nlpod-2026-11-20-playbook-pm</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-20-playbook-pm.mp3" length="4614288" type="audio/mpeg"/>
       <itunes:duration>00:09:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl Midday — Fri Nov 20</title>
-      <description>Punchbowl Midday: Senate Dems begin to draw Iran red line</description>
-      <pubDate>Fri, 20 Nov 2026 18:37:37 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-20-pb-midday</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-20-pb-midday.mp3" length="5835605" type="audio/mpeg"/>
-      <itunes:duration>00:12:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook AM — Fri Nov 20</title>
-      <description>Playbook AM: Governors eye a comeback</description>
-      <pubDate>Fri, 20 Nov 2026 11:19:52 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-20-playbook-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-20-playbook-am.mp3" length="5645904" type="audio/mpeg"/>
-      <itunes:duration>00:11:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
