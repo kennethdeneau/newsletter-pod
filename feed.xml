@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Morning: Punchbowl AM + Inside Congress — Fri Dec 4</title>
+      <description>Punchbowl AM: Can the House pass a megabill? / Inside Congress: What's next for Huang and Lutnick</description>
+      <pubDate>Fri, 04 Dec 2026 10:10:19 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-04-morning</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-04-morning.mp3" length="10185579" type="audio/mpeg"/>
+      <itunes:duration>00:21:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl PM — Thu Dec 3</title>
       <description>Punchbowl PM: The two plans to keep government open</description>
       <pubDate>Fri, 04 Dec 2026 09:48:17 GMT</pubDate>
