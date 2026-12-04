@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-04-playbook-am",
+  "title": "Playbook AM — Fri Dec 4",
+  "description": "Playbook AM: Vance gets veeped",
+  "path": "episodes/nlpod-2026-12-04-playbook-am.mp3",
+  "length": 5095439,
+  "duration": "00:10:37",
+  "seconds": 637,
+  "pubDate": "Fri, 04 Dec 2026 11:12:58 GMT",
+  "published_utc": "2026-12-04T11:12:58.027001+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-04-pm-pulse",
   "title": "PM Pulse — Fri Dec 4",
   "description": "PM Pulse: The PM Pulse 102",
@@ -526,16 +537,5 @@
   "seconds": 706,
   "pubDate": "Fri, 20 Nov 2026 11:19:52 GMT",
   "published_utc": "2026-11-20T11:19:52.978531+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-pm-pulse",
-  "title": "PM Pulse — Fri Nov 20",
-  "description": "PM Pulse: The PM Pulse 093",
-  "path": "episodes/nlpod-2026-11-20-pm-pulse.mp3",
-  "length": 3605517,
-  "duration": "00:07:31",
-  "seconds": 451,
-  "pubDate": "Fri, 20 Nov 2026 11:02:41 GMT",
-  "published_utc": "2026-11-20T11:02:41.253126+00:00"
  }
 ]
