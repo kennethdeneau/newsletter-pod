@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>PM Pulse — Fri Dec 4</title>
+      <description>PM Pulse: The PM Pulse 102</description>
+      <pubDate>Fri, 04 Dec 2026 10:58:53 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-04-pm-pulse</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-04-pm-pulse.mp3" length="4135436" type="audio/mpeg"/>
+      <itunes:duration>00:08:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Morning: Punchbowl AM + Inside Congress — Fri Dec 4</title>
       <description>Punchbowl AM: Can the House pass a megabill? / Inside Congress: What's next for Huang and Lutnick</description>
       <pubDate>Fri, 04 Dec 2026 10:10:19 GMT</pubDate>
@@ -449,15 +458,6 @@
       <guid isPermaLink="false">nlpod-2026-11-20-pm-pulse</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-20-pm-pulse.mp3" length="3605517" type="audio/mpeg"/>
       <itunes:duration>00:07:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning: Punchbowl AM + Inside Congress — Fri Nov 20</title>
-      <description>Punchbowl AM: Democrats’ Medicare conundrum / Inside Congress: Dems draft a curb on Iran war cash</description>
-      <pubDate>Fri, 20 Nov 2026 10:10:30 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-20-morning</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-20-morning.mp3" length="12074860" type="audio/mpeg"/>
-      <itunes:duration>00:25:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

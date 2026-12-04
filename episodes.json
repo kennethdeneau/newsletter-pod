@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-04-pm-pulse",
+  "title": "PM Pulse — Fri Dec 4",
+  "description": "PM Pulse: The PM Pulse 102",
+  "path": "episodes/nlpod-2026-12-04-pm-pulse.mp3",
+  "length": 4135436,
+  "duration": "00:08:37",
+  "seconds": 517,
+  "pubDate": "Fri, 04 Dec 2026 10:58:53 GMT",
+  "published_utc": "2026-12-04T10:58:53.717996+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-04-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Fri Dec 4",
   "description": "Punchbowl AM: Can the House pass a megabill? / Inside Congress: What's next for Huang and Lutnick",
@@ -526,16 +537,5 @@
   "seconds": 451,
   "pubDate": "Fri, 20 Nov 2026 11:02:41 GMT",
   "published_utc": "2026-11-20T11:02:41.253126+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Fri Nov 20",
-  "description": "Punchbowl AM: Democrats’ Medicare conundrum / Inside Congress: Dems draft a curb on Iran war cash",
-  "path": "episodes/nlpod-2026-11-20-morning.mp3",
-  "length": 12074860,
-  "duration": "00:25:09",
-  "seconds": 1509,
-  "pubDate": "Fri, 20 Nov 2026 10:10:30 GMT",
-  "published_utc": "2026-11-20T10:10:30.250808+00:00"
  }
 ]
