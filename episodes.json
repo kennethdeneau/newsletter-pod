@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-04-pb-pm",
+  "title": "Punchbowl PM — Fri Dec 4",
+  "description": "Punchbowl PM: The Punch Power Matrix",
+  "path": "episodes/nlpod-2026-12-04-pb-pm.mp3",
+  "length": 1816080,
+  "duration": "00:03:47",
+  "seconds": 227,
+  "pubDate": "Sat, 05 Dec 2026 03:21:44 GMT",
+  "published_utc": "2026-12-05T03:21:44.118880+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-04-playbook-pm",
   "title": "Playbook PM — Fri Dec 4",
   "description": "Playbook PM: The jobs market stalls out",
