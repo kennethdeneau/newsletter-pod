@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-04-playbook-pm",
+  "title": "Playbook PM — Fri Dec 4",
+  "description": "Playbook PM: The jobs market stalls out",
+  "path": "episodes/nlpod-2026-12-04-playbook-pm.mp3",
+  "length": 4445327,
+  "duration": "00:09:16",
+  "seconds": 556,
+  "pubDate": "Sat, 05 Dec 2026 03:21:30 GMT",
+  "published_utc": "2026-12-05T03:21:30.638604+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-04-pb-midday",
   "title": "Punchbowl Midday — Fri Dec 4",
   "description": "Punchbowl Midday: The dueling GOP stock bills",
@@ -504,27 +515,5 @@
   "seconds": 648,
   "pubDate": "Mon, 23 Nov 2026 10:58:59 GMT",
   "published_utc": "2026-11-23T10:58:59.893246+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-pb-pm",
-  "title": "Punchbowl PM — Fri Nov 20",
-  "description": "Punchbowl PM: Thune on gov’t funding, Iran and FAA",
-  "path": "episodes/nlpod-2026-11-20-pb-pm.mp3",
-  "length": 4429969,
-  "duration": "00:09:14",
-  "seconds": 554,
-  "pubDate": "Fri, 20 Nov 2026 22:48:30 GMT",
-  "published_utc": "2026-11-20T22:48:30.684801+00:00"
- },
- {
-  "guid": "nlpod-2026-11-20-playbook-pm",
-  "title": "Playbook PM — Fri Nov 20",
-  "description": "Playbook PM: The Trump show goes on",
-  "path": "episodes/nlpod-2026-11-20-playbook-pm.mp3",
-  "length": 4614288,
-  "duration": "00:09:37",
-  "seconds": 577,
-  "pubDate": "Fri, 20 Nov 2026 22:17:51 GMT",
-  "published_utc": "2026-11-20T22:17:51.808202+00:00"
  }
 ]
