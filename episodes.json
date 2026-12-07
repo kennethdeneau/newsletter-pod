@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-07-playbook-am",
+  "title": "Playbook AM — Mon Dec 7",
+  "description": "Playbook AM: Waiting for AOC",
+  "path": "episodes/nlpod-2026-12-07-playbook-am.mp3",
+  "length": 4542479,
+  "duration": "00:09:28",
+  "seconds": 568,
+  "pubDate": "Mon, 07 Dec 2026 11:11:46 GMT",
+  "published_utc": "2026-12-07T11:11:46.629331+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-07-pm-pulse",
   "title": "PM Pulse — Mon Dec 7",
   "description": "PM Pulse: The PM Pulse 103",
@@ -537,16 +548,5 @@
   "seconds": 568,
   "pubDate": "Mon, 23 Nov 2026 11:12:47 GMT",
   "published_utc": "2026-11-23T11:12:47.365347+00:00"
- },
- {
-  "guid": "nlpod-2026-11-23-pm-pulse",
-  "title": "PM Pulse — Mon Nov 23",
-  "description": "PM Pulse: The PM Pulse 094",
-  "path": "episodes/nlpod-2026-11-23-pm-pulse.mp3",
-  "length": 5182605,
-  "duration": "00:10:48",
-  "seconds": 648,
-  "pubDate": "Mon, 23 Nov 2026 10:58:59 GMT",
-  "published_utc": "2026-11-23T10:58:59.893246+00:00"
  }
 ]
