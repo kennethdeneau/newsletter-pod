@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-07-playbook-pm",
+  "title": "Playbook PM — Mon Dec 7",
+  "description": "Playbook PM: DSA's data center playbook",
+  "path": "episodes/nlpod-2026-12-07-playbook-pm.mp3",
+  "length": 3677327,
+  "duration": "00:07:40",
+  "seconds": 460,
+  "pubDate": "Mon, 07 Dec 2026 19:52:13 GMT",
+  "published_utc": "2026-12-07T19:52:13.238886+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-07-pb-midday",
   "title": "Punchbowl Midday — Mon Dec 7",
   "description": "Punchbowl Midday: House tries to avoid getting jammed",
