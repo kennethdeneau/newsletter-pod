@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-07-pb-midday",
+  "title": "Punchbowl Midday — Mon Dec 7",
+  "description": "Punchbowl Midday: House tries to avoid getting jammed",
+  "path": "episodes/nlpod-2026-12-07-pb-midday.mp3",
+  "length": 3971668,
+  "duration": "00:08:16",
+  "seconds": 496,
+  "pubDate": "Mon, 07 Dec 2026 18:14:46 GMT",
+  "published_utc": "2026-12-07T18:14:46.594049+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-07-playbook-am",
   "title": "Playbook AM — Mon Dec 7",
   "description": "Playbook AM: Waiting for AOC",
@@ -515,38 +526,5 @@
   "seconds": 536,
   "pubDate": "Tue, 24 Nov 2026 09:51:06 GMT",
   "published_utc": "2026-11-24T09:51:06.344882+00:00"
- },
- {
-  "guid": "nlpod-2026-11-23-pb-am",
-  "title": "Punchbowl AM — Mon Nov 23",
-  "description": "Punchbowl AM: The rise of Black power on the Hill",
-  "path": "episodes/nlpod-2026-11-23-pb-am.mp3",
-  "length": 6291409,
-  "duration": "00:13:06",
-  "seconds": 786,
-  "pubDate": "Mon, 23 Nov 2026 12:29:39 GMT",
-  "published_utc": "2026-11-23T12:29:39.894272+00:00"
- },
- {
-  "guid": "nlpod-2026-11-23-ic",
-  "title": "Inside Congress — Mon Nov 23",
-  "description": "Inside Congress: The Bloc is deciding whether to act like one",
-  "path": "episodes/nlpod-2026-11-23-ic.mp3",
-  "length": 3242068,
-  "duration": "00:06:45",
-  "seconds": 405,
-  "pubDate": "Mon, 23 Nov 2026 11:30:47 GMT",
-  "published_utc": "2026-11-23T11:30:47.637473+00:00"
- },
- {
-  "guid": "nlpod-2026-11-23-playbook-am",
-  "title": "Playbook AM — Mon Nov 23",
-  "description": "Playbook AM: Newsom’s ‘show not tell’ strategy",
-  "path": "episodes/nlpod-2026-11-23-playbook-am.mp3",
-  "length": 4545168,
-  "duration": "00:09:28",
-  "seconds": 568,
-  "pubDate": "Mon, 23 Nov 2026 11:12:47 GMT",
-  "published_utc": "2026-11-23T11:12:47.365347+00:00"
  }
 ]
