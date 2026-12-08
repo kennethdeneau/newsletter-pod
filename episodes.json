@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-08-pb-midday",
+  "title": "Punchbowl Midday — Tue Dec 8",
+  "description": "Punchbowl Midday: The House makes the first move",
+  "path": "episodes/nlpod-2026-12-08-pb-midday.mp3",
+  "length": 5277652,
+  "duration": "00:11:00",
+  "seconds": 660,
+  "pubDate": "Tue, 08 Dec 2026 18:09:45 GMT",
+  "published_utc": "2026-12-08T18:09:45.871885+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-08-playbook-am",
   "title": "Playbook AM — Tue Dec 8",
   "description": "Playbook AM: Pelosi’s last ‘clarion call’",
@@ -526,27 +537,5 @@
   "seconds": 383,
   "pubDate": "Tue, 24 Nov 2026 18:34:37 GMT",
   "published_utc": "2026-11-24T18:34:37.794969+00:00"
- },
- {
-  "guid": "nlpod-2026-11-24-pb-am",
-  "title": "Punchbowl AM — Tue Nov 24",
-  "description": "Punchbowl AM: The eye of the Nvidia storm",
-  "path": "episodes/nlpod-2026-11-24-pb-am.mp3",
-  "length": 7497169,
-  "duration": "00:15:37",
-  "seconds": 937,
-  "pubDate": "Tue, 24 Nov 2026 11:56:59 GMT",
-  "published_utc": "2026-11-24T11:56:59.933894+00:00"
- },
- {
-  "guid": "nlpod-2026-11-24-ic",
-  "title": "Inside Congress — Tue Nov 24",
-  "description": "Inside Congress: Congress vows to ‘put the screws' to Huang",
-  "path": "episodes/nlpod-2026-11-24-ic.mp3",
-  "length": 3405844,
-  "duration": "00:07:06",
-  "seconds": 426,
-  "pubDate": "Tue, 24 Nov 2026 11:33:35 GMT",
-  "published_utc": "2026-11-24T11:33:35.637425+00:00"
  }
 ]

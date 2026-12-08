@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl Midday — Tue Dec 8</title>
+      <description>Punchbowl Midday: The House makes the first move</description>
+      <pubDate>Tue, 08 Dec 2026 18:09:45 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-08-pb-midday</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-08-pb-midday.mp3" length="5277652" type="audio/mpeg"/>
+      <itunes:duration>00:11:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook AM — Tue Dec 8</title>
       <description>Playbook AM: Pelosi’s last ‘clarion call’</description>
       <pubDate>Tue, 08 Dec 2026 11:12:43 GMT</pubDate>
@@ -449,24 +458,6 @@
       <guid isPermaLink="false">nlpod-2026-11-24-playbook-pm</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-24-playbook-pm.mp3" length="3062928" type="audio/mpeg"/>
       <itunes:duration>00:06:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl AM — Tue Nov 24</title>
-      <description>Punchbowl AM: The eye of the Nvidia storm</description>
-      <pubDate>Tue, 24 Nov 2026 11:56:59 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-24-pb-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-24-pb-am.mp3" length="7497169" type="audio/mpeg"/>
-      <itunes:duration>00:15:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Inside Congress — Tue Nov 24</title>
-      <description>Inside Congress: Congress vows to ‘put the screws' to Huang</description>
-      <pubDate>Tue, 24 Nov 2026 11:33:35 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-24-ic</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-24-ic.mp3" length="3405844" type="audio/mpeg"/>
-      <itunes:duration>00:07:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
