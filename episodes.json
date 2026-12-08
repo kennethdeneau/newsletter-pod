@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-08-morning",
+  "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 8",
+  "description": "Punchbowl AM: One last round of House GOP vs. Senate Republicans / Inside Congress: Thune seeks time as House eyes skinny stopgap",
+  "path": "episodes/nlpod-2026-12-08-morning.mp3",
+  "length": 10065387,
+  "duration": "00:20:58",
+  "seconds": 1258,
+  "pubDate": "Tue, 08 Dec 2026 10:04:29 GMT",
+  "published_utc": "2026-12-08T10:04:29.890616+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-07-pb-pm",
   "title": "Punchbowl PM — Mon Dec 7",
   "description": "Punchbowl PM: The Senate-House crash",
@@ -537,16 +548,5 @@
   "seconds": 739,
   "pubDate": "Tue, 24 Nov 2026 10:59:00 GMT",
   "published_utc": "2026-11-24T10:59:00.740464+00:00"
- },
- {
-  "guid": "nlpod-2026-11-23-playbook-pm",
-  "title": "Playbook PM — Mon Nov 23",
-  "description": "Playbook PM: Huang’s reverse Scaramucci",
-  "path": "episodes/nlpod-2026-11-23-playbook-pm.mp3",
-  "length": 4289040,
-  "duration": "00:08:56",
-  "seconds": 536,
-  "pubDate": "Tue, 24 Nov 2026 09:51:06 GMT",
-  "published_utc": "2026-11-24T09:51:06.344882+00:00"
  }
 ]
