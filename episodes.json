@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-08-pm-pulse",
+  "title": "PM Pulse — Tue Dec 8",
+  "description": "PM Pulse: The PM Pulse 104",
+  "path": "episodes/nlpod-2026-12-08-pm-pulse.mp3",
+  "length": 4061324,
+  "duration": "00:08:28",
+  "seconds": 508,
+  "pubDate": "Tue, 08 Dec 2026 11:00:00 GMT",
+  "published_utc": "2026-12-08T11:00:00.039086+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-08-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 8",
   "description": "Punchbowl AM: One last round of House GOP vs. Senate Republicans / Inside Congress: Thune seeks time as House eyes skinny stopgap",
@@ -537,16 +548,5 @@
   "seconds": 534,
   "pubDate": "Tue, 24 Nov 2026 11:10:13 GMT",
   "published_utc": "2026-11-24T11:10:13.283649+00:00"
- },
- {
-  "guid": "nlpod-2026-11-24-pm-pulse",
-  "title": "PM Pulse — Tue Nov 24",
-  "description": "PM Pulse: The PM Pulse 095",
-  "path": "episodes/nlpod-2026-11-24-pm-pulse.mp3",
-  "length": 5912589,
-  "duration": "00:12:19",
-  "seconds": 739,
-  "pubDate": "Tue, 24 Nov 2026 10:59:00 GMT",
-  "published_utc": "2026-11-24T10:59:00.740464+00:00"
  }
 ]
