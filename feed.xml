@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Tue Dec 8</title>
+      <description>Playbook AM: Pelosi’s last ‘clarion call’</description>
+      <pubDate>Tue, 08 Dec 2026 11:12:43 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-08-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-08-playbook-am.mp3" length="5336591" type="audio/mpeg"/>
+      <itunes:duration>00:11:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Tue Dec 8</title>
       <description>PM Pulse: The PM Pulse 104</description>
       <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
@@ -458,15 +467,6 @@
       <guid isPermaLink="false">nlpod-2026-11-24-ic</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-24-ic.mp3" length="3405844" type="audio/mpeg"/>
       <itunes:duration>00:07:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook AM — Tue Nov 24</title>
-      <description>Playbook AM: Warren puts Nvidia, and Jensen, on notice</description>
-      <pubDate>Tue, 24 Nov 2026 11:10:13 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-24-playbook-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-24-playbook-am.mp3" length="4268688" type="audio/mpeg"/>
-      <itunes:duration>00:08:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
