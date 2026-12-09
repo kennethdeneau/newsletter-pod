@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-09-ic",
+  "title": "Inside Congress — Wed Dec 9",
+  "description": "Inside Congress: Chambers race on rival funding plans",
+  "path": "episodes/nlpod-2026-12-09-ic.mp3",
+  "length": 5861331,
+  "duration": "00:12:13",
+  "seconds": 733,
+  "pubDate": "Wed, 09 Dec 2026 11:41:17 GMT",
+  "published_utc": "2026-12-09T11:41:17.378812+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-08-pb-pm",
   "title": "Punchbowl PM — Tue Dec 8",
   "description": "Punchbowl PM: The Senate tries to jam the House",
@@ -515,38 +526,5 @@
   "seconds": 955,
   "pubDate": "Wed, 25 Nov 2026 11:53:22 GMT",
   "published_utc": "2026-11-25T11:53:22.369754+00:00"
- },
- {
-  "guid": "nlpod-2026-11-25-ic",
-  "title": "Inside Congress — Wed Nov 25",
-  "description": "Inside Congress: What voters expect from Democrats",
-  "path": "episodes/nlpod-2026-11-25-ic.mp3",
-  "length": 4127764,
-  "duration": "00:08:36",
-  "seconds": 516,
-  "pubDate": "Wed, 25 Nov 2026 11:31:21 GMT",
-  "published_utc": "2026-11-25T11:31:21.572798+00:00"
- },
- {
-  "guid": "nlpod-2026-11-25-playbook-am",
-  "title": "Playbook AM — Wed Nov 25",
-  "description": "Playbook AM: Begun, the Medicare for All war has",
-  "path": "episodes/nlpod-2026-11-25-playbook-am.mp3",
-  "length": 5697552,
-  "duration": "00:11:52",
-  "seconds": 712,
-  "pubDate": "Wed, 25 Nov 2026 11:10:43 GMT",
-  "published_utc": "2026-11-25T11:10:43.065755+00:00"
- },
- {
-  "guid": "nlpod-2026-11-25-pm-pulse",
-  "title": "PM Pulse — Wed Nov 25",
-  "description": "PM Pulse: The PM Pulse 096",
-  "path": "episodes/nlpod-2026-11-25-pm-pulse.mp3",
-  "length": 5000781,
-  "duration": "00:10:25",
-  "seconds": 625,
-  "pubDate": "Wed, 25 Nov 2026 10:58:23 GMT",
-  "published_utc": "2026-11-25T10:58:23.760001+00:00"
  }
 ]
