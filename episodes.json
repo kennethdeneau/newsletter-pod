@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-09-playbook-pm",
+  "title": "Playbook PM — Wed Dec 9",
+  "description": "Playbook PM: SCOTUS torn on 3rd-country deportations",
+  "path": "episodes/nlpod-2026-12-09-playbook-pm.mp3",
+  "length": 4015247,
+  "duration": "00:08:22",
+  "seconds": 502,
+  "pubDate": "Wed, 09 Dec 2026 19:12:35 GMT",
+  "published_utc": "2026-12-09T19:12:35.370369+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-09-pb-midday",
   "title": "Punchbowl Midday — Wed Dec 9",
   "description": "Punchbowl Midday: Johnson, Thune continue down divergent paths",
@@ -548,16 +559,5 @@
   "seconds": 486,
   "pubDate": "Thu, 26 Nov 2026 11:01:43 GMT",
   "published_utc": "2026-11-26T11:01:43.824142+00:00"
- },
- {
-  "guid": "nlpod-2026-11-25-playbook-pm",
-  "title": "Playbook PM — Wed Nov 25",
-  "description": "Playbook PM: Congress’ next AI angler",
-  "path": "episodes/nlpod-2026-11-25-playbook-pm.mp3",
-  "length": 3869328,
-  "duration": "00:08:04",
-  "seconds": 484,
-  "pubDate": "Wed, 25 Nov 2026 18:53:16 GMT",
-  "published_utc": "2026-11-25T18:53:16.307256+00:00"
  }
 ]
