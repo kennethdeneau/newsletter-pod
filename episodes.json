@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-09-pb-am",
+  "title": "Punchbowl AM — Wed Dec 9",
+  "description": "Punchbowl AM: Decision day for Hill leaders",
+  "path": "episodes/nlpod-2026-12-09-pb-am.mp3",
+  "length": 6181392,
+  "duration": "00:12:53",
+  "seconds": 773,
+  "pubDate": "Wed, 09 Dec 2026 16:37:24 GMT",
+  "published_utc": "2026-12-09T16:37:24.201034+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-09-pm-pulse",
   "title": "PM Pulse — Wed Dec 9",
   "description": "PM Pulse: The PM Pulse 105",
@@ -537,16 +548,5 @@
   "seconds": 484,
   "pubDate": "Wed, 25 Nov 2026 18:53:16 GMT",
   "published_utc": "2026-11-25T18:53:16.307256+00:00"
- },
- {
-  "guid": "nlpod-2026-11-25-pb-am",
-  "title": "Punchbowl AM — Wed Nov 25",
-  "description": "Punchbowl AM: Will there be a redistricting detente?",
-  "path": "episodes/nlpod-2026-11-25-pb-am.mp3",
-  "length": 7640593,
-  "duration": "00:15:55",
-  "seconds": 955,
-  "pubDate": "Wed, 25 Nov 2026 11:53:22 GMT",
-  "published_utc": "2026-11-25T11:53:22.369754+00:00"
  }
 ]

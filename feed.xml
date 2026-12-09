@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl AM — Wed Dec 9</title>
+      <description>Punchbowl AM: Decision day for Hill leaders</description>
+      <pubDate>Wed, 09 Dec 2026 16:37:24 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-09-pb-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-pb-am.mp3" length="6181392" type="audio/mpeg"/>
+      <itunes:duration>00:12:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Wed Dec 9</title>
       <description>PM Pulse: The PM Pulse 105</description>
       <pubDate>Wed, 09 Dec 2026 11:43:22 GMT</pubDate>
@@ -458,15 +467,6 @@
       <guid isPermaLink="false">nlpod-2026-11-25-playbook-pm</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-25-playbook-pm.mp3" length="3869328" type="audio/mpeg"/>
       <itunes:duration>00:08:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl AM — Wed Nov 25</title>
-      <description>Punchbowl AM: Will there be a redistricting detente?</description>
-      <pubDate>Wed, 25 Nov 2026 11:53:22 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-25-pb-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-25-pb-am.mp3" length="7640593" type="audio/mpeg"/>
-      <itunes:duration>00:15:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
