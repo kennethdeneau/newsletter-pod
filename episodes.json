@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-09-pb-pm",
+  "title": "Punchbowl PM — Wed Dec 9",
+  "description": "Punchbowl PM: House pulls ahead",
+  "path": "episodes/nlpod-2026-12-09-pb-pm.mp3",
+  "length": 4685904,
+  "duration": "00:09:46",
+  "seconds": 586,
+  "pubDate": "Wed, 09 Dec 2026 22:55:36 GMT",
+  "published_utc": "2026-12-09T22:55:36.582034+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-09-playbook-pm",
   "title": "Playbook PM — Wed Dec 9",
   "description": "Playbook PM: SCOTUS torn on 3rd-country deportations",

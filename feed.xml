@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl PM — Wed Dec 9</title>
+      <description>Punchbowl PM: House pulls ahead</description>
+      <pubDate>Wed, 09 Dec 2026 22:55:36 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-09-pb-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-pb-pm.mp3" length="4685904" type="audio/mpeg"/>
+      <itunes:duration>00:09:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook PM — Wed Dec 9</title>
       <description>Playbook PM: SCOTUS torn on 3rd-country deportations</description>
       <pubDate>Wed, 09 Dec 2026 19:12:35 GMT</pubDate>
