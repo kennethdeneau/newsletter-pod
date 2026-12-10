@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl PM — Thu Dec 10</title>
+      <description>Punchbowl PM: Johnson vows to try again</description>
+      <pubDate>Thu, 10 Dec 2026 22:49:05 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-10-pb-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-10-pb-pm.mp3" length="3590161" type="audio/mpeg"/>
+      <itunes:duration>00:07:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook PM — Thu Dec 10</title>
       <description>Playbook PM: Is everyone a populist now?</description>
       <pubDate>Thu, 10 Dec 2026 18:56:12 GMT</pubDate>
