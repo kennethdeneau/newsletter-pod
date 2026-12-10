@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl Midday — Thu Dec 10</title>
+      <description>Punchbowl Midday: The Senate is taking the life raft</description>
+      <pubDate>Thu, 10 Dec 2026 17:48:56 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-10-pb-midday</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-10-pb-midday.mp3" length="3408533" type="audio/mpeg"/>
+      <itunes:duration>00:07:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook AM — Thu Dec 10</title>
       <description>Playbook AM: Dems ride a reverse Beetlemania</description>
       <pubDate>Thu, 10 Dec 2026 11:09:42 GMT</pubDate>
@@ -494,15 +503,6 @@
       <guid isPermaLink="false">nlpod-2026-11-27-playbook-am</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-27-playbook-am.mp3" length="3503184" type="audio/mpeg"/>
       <itunes:duration>00:07:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook AM — Thu Nov 26</title>
-      <description>Playbook AM: Year of Jubilee</description>
-      <pubDate>Thu, 26 Nov 2026 17:18:35 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-26-playbook-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-26-playbook-am.mp3" length="2681424" type="audio/mpeg"/>
-      <itunes:duration>00:05:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

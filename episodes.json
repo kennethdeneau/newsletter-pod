@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-10-pb-midday",
+  "title": "Punchbowl Midday — Thu Dec 10",
+  "description": "Punchbowl Midday: The Senate is taking the life raft",
+  "path": "episodes/nlpod-2026-12-10-pb-midday.mp3",
+  "length": 3408533,
+  "duration": "00:07:06",
+  "seconds": 426,
+  "pubDate": "Thu, 10 Dec 2026 17:48:56 GMT",
+  "published_utc": "2026-12-10T17:48:56.298945+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-10-playbook-am",
   "title": "Playbook AM — Thu Dec 10",
   "description": "Playbook AM: Dems ride a reverse Beetlemania",
@@ -581,16 +592,5 @@
   "seconds": 438,
   "pubDate": "Fri, 27 Nov 2026 14:05:35 GMT",
   "published_utc": "2026-11-27T14:05:35.553187+00:00"
- },
- {
-  "guid": "nlpod-2026-11-26-playbook-am",
-  "title": "Playbook AM — Thu Nov 26",
-  "description": "Playbook AM: Year of Jubilee",
-  "path": "episodes/nlpod-2026-11-26-playbook-am.mp3",
-  "length": 2681424,
-  "duration": "00:05:35",
-  "seconds": 335,
-  "pubDate": "Thu, 26 Nov 2026 17:18:35 GMT",
-  "published_utc": "2026-11-26T17:18:35.194366+00:00"
  }
 ]
