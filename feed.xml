@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Fri Dec 11</title>
+      <description>Playbook AM: ‘Succession’: White House edition</description>
+      <pubDate>Fri, 11 Dec 2026 11:13:51 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-11-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-11-playbook-am.mp3" length="5584848" type="audio/mpeg"/>
+      <itunes:duration>00:11:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Fri Dec 11</title>
       <description>PM Pulse: The PM Pulse 107</description>
       <pubDate>Fri, 11 Dec 2026 10:58:17 GMT</pubDate>
