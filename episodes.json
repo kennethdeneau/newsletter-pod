@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-11-pb-midday",
+  "title": "Punchbowl Midday — Fri Dec 11",
+  "description": "Punchbowl Midday: The shutdown is coming to an end",
+  "path": "episodes/nlpod-2026-12-11-pb-midday.mp3",
+  "length": 5211221,
+  "duration": "00:10:51",
+  "seconds": 651,
+  "pubDate": "Fri, 11 Dec 2026 18:27:29 GMT",
+  "published_utc": "2026-12-11T18:27:29.370212+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-11-playbook-am",
   "title": "Playbook AM — Fri Dec 11",
   "description": "Playbook AM: ‘Succession’: White House edition",
@@ -636,16 +647,5 @@
   "seconds": 1343,
   "pubDate": "Mon, 30 Nov 2026 10:05:23 GMT",
   "published_utc": "2026-11-30T10:05:23.386279+00:00"
- },
- {
-  "guid": "nlpod-2026-11-27-playbook-am",
-  "title": "Playbook AM — Fri Nov 27",
-  "description": "Playbook AM: Democrats recast Jan. 6’s long shadow",
-  "path": "episodes/nlpod-2026-11-27-playbook-am.mp3",
-  "length": 3503184,
-  "duration": "00:07:18",
-  "seconds": 438,
-  "pubDate": "Fri, 27 Nov 2026 14:05:35 GMT",
-  "published_utc": "2026-11-27T14:05:35.553187+00:00"
  }
 ]
