@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Morning: Punchbowl AM + Inside Congress — Tue Dec 15</title>
+      <description>Punchbowl AM: Congress is squeezed / Inside Congress: Mike Johnson’s final floor test</description>
+      <pubDate>Tue, 15 Dec 2026 10:03:58 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-15-morning</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-15-morning.mp3" length="9931756" type="audio/mpeg"/>
+      <itunes:duration>00:20:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl PM — Mon Dec 14</title>
       <description>Punchbowl PM: We hope you don’t have weekend plans</description>
       <pubDate>Mon, 14 Dec 2026 22:36:42 GMT</pubDate>
@@ -566,15 +575,6 @@
       <guid isPermaLink="false">nlpod-2026-12-01-morning</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-01-morning.mp3" length="11757291" type="audio/mpeg"/>
       <itunes:duration>00:24:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl PM — Mon Nov 30</title>
-      <description>Punchbowl PM: Thune on funding, Nvidia and more</description>
-      <pubDate>Tue, 01 Dec 2026 09:49:24 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-11-30-pb-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-11-30-pb-pm.mp3" length="4383889" type="audio/mpeg"/>
-      <itunes:duration>00:09:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
