@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-15-pm-pulse",
+  "title": "PM Pulse — Tue Dec 15",
+  "description": "PM Pulse: The PM Pulse 109",
+  "path": "episodes/nlpod-2026-12-15-pm-pulse.mp3",
+  "length": 4317261,
+  "duration": "00:09:00",
+  "seconds": 540,
+  "pubDate": "Tue, 15 Dec 2026 10:58:25 GMT",
+  "published_utc": "2026-12-15T10:58:25.176141+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-15-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 15",
   "description": "Punchbowl AM: Congress is squeezed / Inside Congress: Mike Johnson’s final floor test",
@@ -658,27 +669,5 @@
   "seconds": 515,
   "pubDate": "Tue, 01 Dec 2026 11:04:12 GMT",
   "published_utc": "2026-12-01T11:04:12.604305+00:00"
- },
- {
-  "guid": "nlpod-2026-12-01-pm-pulse",
-  "title": "PM Pulse — Tue Dec 1",
-  "description": "PM Pulse: The PM Pulse 099",
-  "path": "episodes/nlpod-2026-12-01-pm-pulse.mp3",
-  "length": 5548556,
-  "duration": "00:11:34",
-  "seconds": 694,
-  "pubDate": "Tue, 01 Dec 2026 10:57:16 GMT",
-  "published_utc": "2026-12-01T10:57:16.413481+00:00"
- },
- {
-  "guid": "nlpod-2026-12-01-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 1",
-  "description": "Punchbowl AM: Schumer, CVH and what it means for the lame duck / Inside Congress: Schumer vs. Van Hollen comes to a head",
-  "path": "episodes/nlpod-2026-12-01-morning.mp3",
-  "length": 11757291,
-  "duration": "00:24:30",
-  "seconds": 1470,
-  "pubDate": "Tue, 01 Dec 2026 10:10:27 GMT",
-  "published_utc": "2026-12-01T10:10:27.600603+00:00"
  }
 ]
