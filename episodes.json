@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-15-playbook-am",
+  "title": "Playbook AM — Tue Dec 15",
+  "description": "Playbook AM: What electability is worth to voters",
+  "path": "episodes/nlpod-2026-12-15-playbook-am.mp3",
+  "length": 5026320,
+  "duration": "00:10:28",
+  "seconds": 628,
+  "pubDate": "Tue, 15 Dec 2026 11:13:12 GMT",
+  "published_utc": "2026-12-15T11:13:12.363584+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-15-pm-pulse",
   "title": "PM Pulse — Tue Dec 15",
   "description": "PM Pulse: The PM Pulse 109",
@@ -658,16 +669,5 @@
   "seconds": 866,
   "pubDate": "Tue, 01 Dec 2026 18:23:06 GMT",
   "published_utc": "2026-12-01T18:23:06.012800+00:00"
- },
- {
-  "guid": "nlpod-2026-12-01-playbook-am",
-  "title": "Playbook AM — Tue Dec 1",
-  "description": "Playbook AM: What Van Hollen wins even if he loses",
-  "path": "episodes/nlpod-2026-12-01-playbook-am.mp3",
-  "length": 4117583,
-  "duration": "00:08:35",
-  "seconds": 515,
-  "pubDate": "Tue, 01 Dec 2026 11:04:12 GMT",
-  "published_utc": "2026-12-01T11:04:12.604305+00:00"
  }
 ]
