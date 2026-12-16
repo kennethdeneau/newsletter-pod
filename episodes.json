@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-pb-pm",
+  "title": "Punchbowl PM — Wed Dec 16",
+  "description": "Punchbowl PM: Is this the end?",
+  "path": "episodes/nlpod-2026-12-16-pb-pm.mp3",
+  "length": 6749713,
+  "duration": "00:14:04",
+  "seconds": 844,
+  "pubDate": "Wed, 16 Dec 2026 22:36:32 GMT",
+  "published_utc": "2026-12-16T22:36:32.317200+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-playbook-pm",
   "title": "Playbook PM — Wed Dec 16",
   "description": "Playbook PM: Congress catches up on AI",

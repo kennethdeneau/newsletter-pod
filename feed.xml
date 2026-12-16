@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl PM — Wed Dec 16</title>
+      <description>Punchbowl PM: Is this the end?</description>
+      <pubDate>Wed, 16 Dec 2026 22:36:32 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-16-pb-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-16-pb-pm.mp3" length="6749713" type="audio/mpeg"/>
+      <itunes:duration>00:14:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook PM — Wed Dec 16</title>
       <description>Playbook PM: Congress catches up on AI</description>
       <pubDate>Wed, 16 Dec 2026 19:35:20 GMT</pubDate>
