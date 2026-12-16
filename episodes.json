@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-morning",
+  "title": "Morning: Punchbowl AM + Inside Congress — Wed Dec 16",
+  "description": "Punchbowl AM: Lawmakers ask: Now what? / Inside Congress: Dems take on Trump’s spending ploys",
+  "path": "episodes/nlpod-2026-12-16-morning.mp3",
+  "length": 10449196,
+  "duration": "00:21:46",
+  "seconds": 1306,
+  "pubDate": "Wed, 16 Dec 2026 10:02:50 GMT",
+  "published_utc": "2026-12-16T10:02:50.175420+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-15-pb-pm",
   "title": "Punchbowl PM — Tue Dec 15",
   "description": "Punchbowl PM: A humiliating day for House GOP leadership",
@@ -669,27 +680,5 @@
   "seconds": 1538,
   "pubDate": "Wed, 02 Dec 2026 10:04:50 GMT",
   "published_utc": "2026-12-02T10:04:50.934709+00:00"
- },
- {
-  "guid": "nlpod-2026-12-01-pb-pm",
-  "title": "Punchbowl PM — Tue Dec 1",
-  "description": "Punchbowl PM: Permitting reform heads to Trump’s desk",
-  "path": "episodes/nlpod-2026-12-01-pb-pm.mp3",
-  "length": 6363216,
-  "duration": "00:13:15",
-  "seconds": 795,
-  "pubDate": "Wed, 02 Dec 2026 09:50:07 GMT",
-  "published_utc": "2026-12-02T09:50:07.916203+00:00"
- },
- {
-  "guid": "nlpod-2026-12-01-playbook-pm",
-  "title": "Playbook PM — Tue Dec 1",
-  "description": "Playbook PM: Huang mounts his defense on the Hill",
-  "path": "episodes/nlpod-2026-12-01-playbook-pm.mp3",
-  "length": 3439247,
-  "duration": "00:07:10",
-  "seconds": 430,
-  "pubDate": "Wed, 02 Dec 2026 09:49:31 GMT",
-  "published_utc": "2026-12-02T09:49:31.885918+00:00"
  }
 ]
