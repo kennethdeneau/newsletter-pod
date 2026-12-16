@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-pb-midday",
+  "title": "Punchbowl Midday — Wed Dec 16",
+  "description": "Punchbowl Midday: Thune frets on FISA",
+  "path": "episodes/nlpod-2026-12-16-pb-midday.mp3",
+  "length": 3828245,
+  "duration": "00:07:58",
+  "seconds": 478,
+  "pubDate": "Wed, 16 Dec 2026 17:49:10 GMT",
+  "published_utc": "2026-12-16T17:49:10.180642+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-playbook-am",
   "title": "Playbook AM — Wed Dec 16",
   "description": "Playbook AM: The new Texas playbook",
@@ -669,16 +680,5 @@
   "seconds": 677,
   "pubDate": "Wed, 02 Dec 2026 18:14:20 GMT",
   "published_utc": "2026-12-02T18:14:20.986328+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-playbook-am",
-  "title": "Playbook AM — Wed Dec 2",
-  "description": "Playbook AM: Huang’s ‘most dangerous’ Hill adversaries",
-  "path": "episodes/nlpod-2026-12-02-playbook-am.mp3",
-  "length": 6829007,
-  "duration": "00:14:14",
-  "seconds": 854,
-  "pubDate": "Wed, 02 Dec 2026 11:09:44 GMT",
-  "published_utc": "2026-12-02T11:09:44.527635+00:00"
  }
 ]
