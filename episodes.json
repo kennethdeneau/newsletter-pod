@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-playbook-pm",
+  "title": "Playbook PM — Wed Dec 16",
+  "description": "Playbook PM: Congress catches up on AI",
+  "path": "episodes/nlpod-2026-12-16-playbook-pm.mp3",
+  "length": 2973264,
+  "duration": "00:06:12",
+  "seconds": 372,
+  "pubDate": "Wed, 16 Dec 2026 19:35:20 GMT",
+  "published_utc": "2026-12-16T19:35:20.917642+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-pb-midday",
   "title": "Punchbowl Midday — Wed Dec 16",
   "description": "Punchbowl Midday: Thune frets on FISA",
@@ -658,27 +669,5 @@
   "seconds": 845,
   "pubDate": "Thu, 03 Dec 2026 09:48:08 GMT",
   "published_utc": "2026-12-03T09:48:08.421678+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-playbook-pm",
-  "title": "Playbook PM — Wed Dec 2",
-  "description": "Playbook PM: Abundance ups the ante",
-  "path": "episodes/nlpod-2026-12-02-playbook-pm.mp3",
-  "length": 4291727,
-  "duration": "00:08:56",
-  "seconds": 536,
-  "pubDate": "Wed, 02 Dec 2026 18:39:58 GMT",
-  "published_utc": "2026-12-02T18:39:58.591258+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-pb-midday",
-  "title": "Punchbowl Midday — Wed Dec 2",
-  "description": "Punchbowl Midday: Jensen is back",
-  "path": "episodes/nlpod-2026-12-02-pb-midday.mp3",
-  "length": 5415892,
-  "duration": "00:11:17",
-  "seconds": 677,
-  "pubDate": "Wed, 02 Dec 2026 18:14:20 GMT",
-  "published_utc": "2026-12-02T18:14:20.986328+00:00"
  }
 ]
