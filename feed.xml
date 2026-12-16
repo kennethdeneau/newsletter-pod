@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>PM Pulse — Wed Dec 16</title>
+      <description>PM Pulse: The PM Pulse 110</description>
+      <pubDate>Wed, 16 Dec 2026 10:58:19 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-16-pm-pulse</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-16-pm-pulse.mp3" length="4506765" type="audio/mpeg"/>
+      <itunes:duration>00:09:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Morning: Punchbowl AM + Inside Congress — Wed Dec 16</title>
       <description>Punchbowl AM: Lawmakers ask: Now what? / Inside Congress: Dems take on Trump’s spending ploys</description>
       <pubDate>Wed, 16 Dec 2026 10:02:50 GMT</pubDate>
@@ -566,15 +575,6 @@
       <guid isPermaLink="false">nlpod-2026-12-02-pm-pulse</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-02-pm-pulse.mp3" length="4547660" type="audio/mpeg"/>
       <itunes:duration>00:09:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning: Punchbowl AM + Inside Congress — Wed Dec 2</title>
-      <description>Punchbowl AM: Now Schumer has a real challenge on his hands / Inside Congress: Senators get serious on Iran war curbs</description>
-      <pubDate>Wed, 02 Dec 2026 10:04:50 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-02-morning</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-02-morning.mp3" length="12305451" type="audio/mpeg"/>
-      <itunes:duration>00:25:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

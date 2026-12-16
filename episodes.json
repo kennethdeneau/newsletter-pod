@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-pm-pulse",
+  "title": "PM Pulse — Wed Dec 16",
+  "description": "PM Pulse: The PM Pulse 110",
+  "path": "episodes/nlpod-2026-12-16-pm-pulse.mp3",
+  "length": 4506765,
+  "duration": "00:09:23",
+  "seconds": 563,
+  "pubDate": "Wed, 16 Dec 2026 10:58:19 GMT",
+  "published_utc": "2026-12-16T10:58:19.079833+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Wed Dec 16",
   "description": "Punchbowl AM: Lawmakers ask: Now what? / Inside Congress: Dems take on Trump’s spending ploys",
@@ -669,16 +680,5 @@
   "seconds": 568,
   "pubDate": "Wed, 02 Dec 2026 11:00:58 GMT",
   "published_utc": "2026-12-02T11:00:58.421757+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Wed Dec 2",
-  "description": "Punchbowl AM: Now Schumer has a real challenge on his hands / Inside Congress: Senators get serious on Iran war curbs",
-  "path": "episodes/nlpod-2026-12-02-morning.mp3",
-  "length": 12305451,
-  "duration": "00:25:38",
-  "seconds": 1538,
-  "pubDate": "Wed, 02 Dec 2026 10:04:50 GMT",
-  "published_utc": "2026-12-02T10:04:50.934709+00:00"
  }
 ]
