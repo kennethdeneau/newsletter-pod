@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-16-playbook-am",
+  "title": "Playbook AM — Wed Dec 16",
+  "description": "Playbook AM: The new Texas playbook",
+  "path": "episodes/nlpod-2026-12-16-playbook-am.mp3",
+  "length": 5538768,
+  "duration": "00:11:32",
+  "seconds": 692,
+  "pubDate": "Wed, 16 Dec 2026 11:06:58 GMT",
+  "published_utc": "2026-12-16T11:06:58.521837+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-pm-pulse",
   "title": "PM Pulse — Wed Dec 16",
   "description": "PM Pulse: The PM Pulse 110",
@@ -669,16 +680,5 @@
   "seconds": 854,
   "pubDate": "Wed, 02 Dec 2026 11:09:44 GMT",
   "published_utc": "2026-12-02T11:09:44.527635+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-pm-pulse",
-  "title": "PM Pulse — Wed Dec 2",
-  "description": "PM Pulse: The PM Pulse 100",
-  "path": "episodes/nlpod-2026-12-02-pm-pulse.mp3",
-  "length": 4547660,
-  "duration": "00:09:28",
-  "seconds": 568,
-  "pubDate": "Wed, 02 Dec 2026 11:00:58 GMT",
-  "published_utc": "2026-12-02T11:00:58.421757+00:00"
  }
 ]
