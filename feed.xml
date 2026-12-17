@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook PM — Thu Dec 17</title>
+      <description>Playbook PM: The GOP majority's fizzling finale</description>
+      <pubDate>Thu, 17 Dec 2026 19:33:42 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-17-playbook-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-17-playbook-pm.mp3" length="4181520" type="audio/mpeg"/>
+      <itunes:duration>00:08:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl Midday — Thu Dec 17</title>
       <description>Punchbowl Midday: Lutnick bombs</description>
       <pubDate>Thu, 17 Dec 2026 18:21:43 GMT</pubDate>
@@ -566,15 +575,6 @@
       <guid isPermaLink="false">nlpod-2026-12-03-playbook-pm</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-03-playbook-pm.mp3" length="4437647" type="audio/mpeg"/>
       <itunes:duration>00:09:15</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl Midday — Thu Dec 3</title>
-      <description>Punchbowl Midday: Jensen’s faceplant</description>
-      <pubDate>Thu, 03 Dec 2026 18:30:36 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-03-pb-midday</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-03-pb-midday.mp3" length="5413396" type="audio/mpeg"/>
-      <itunes:duration>00:11:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
