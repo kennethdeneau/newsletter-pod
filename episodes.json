@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-17-playbook-am",
+  "title": "Playbook AM — Thu Dec 17",
+  "description": "Playbook AM: Lutnick takes a turn in the hot seat",
+  "path": "episodes/nlpod-2026-12-17-playbook-am.mp3",
+  "length": 5477328,
+  "duration": "00:11:25",
+  "seconds": 685,
+  "pubDate": "Thu, 17 Dec 2026 11:08:15 GMT",
+  "published_utc": "2026-12-17T11:08:15.825456+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-17-pm-pulse",
   "title": "PM Pulse — Thu Dec 17",
   "description": "PM Pulse: The PM Pulse 111",
@@ -669,16 +680,5 @@
   "seconds": 720,
   "pubDate": "Thu, 03 Dec 2026 11:14:01 GMT",
   "published_utc": "2026-12-03T11:14:01.763628+00:00"
- },
- {
-  "guid": "nlpod-2026-12-03-pm-pulse",
-  "title": "PM Pulse — Thu Dec 3",
-  "description": "PM Pulse: The PM Pulse 101",
-  "path": "episodes/nlpod-2026-12-03-pm-pulse.mp3",
-  "length": 4870220,
-  "duration": "00:10:09",
-  "seconds": 609,
-  "pubDate": "Thu, 03 Dec 2026 10:59:39 GMT",
-  "published_utc": "2026-12-03T10:59:39.712493+00:00"
  }
 ]

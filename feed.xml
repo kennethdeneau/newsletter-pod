@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Thu Dec 17</title>
+      <description>Playbook AM: Lutnick takes a turn in the hot seat</description>
+      <pubDate>Thu, 17 Dec 2026 11:08:15 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-17-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-17-playbook-am.mp3" length="5477328" type="audio/mpeg"/>
+      <itunes:duration>00:11:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Thu Dec 17</title>
       <description>PM Pulse: The PM Pulse 111</description>
       <pubDate>Thu, 17 Dec 2026 10:58:54 GMT</pubDate>
@@ -566,15 +575,6 @@
       <guid isPermaLink="false">nlpod-2026-12-03-playbook-am</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-03-playbook-am.mp3" length="5758991" type="audio/mpeg"/>
       <itunes:duration>00:12:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>PM Pulse — Thu Dec 3</title>
-      <description>PM Pulse: The PM Pulse 101</description>
-      <pubDate>Thu, 03 Dec 2026 10:59:39 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-03-pm-pulse</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-03-pm-pulse.mp3" length="4870220" type="audio/mpeg"/>
-      <itunes:duration>00:10:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
