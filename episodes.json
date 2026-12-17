@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-17-morning",
+  "title": "Morning: Punchbowl AM + Inside Congress — Thu Dec 17",
+  "description": "Punchbowl AM: Congress readies to overturn Trump’s Epstein veto / Inside Congress: Lutnick into the lion’s den",
+  "path": "episodes/nlpod-2026-12-17-morning.mp3",
+  "length": 12586924,
+  "duration": "00:26:13",
+  "seconds": 1573,
+  "pubDate": "Thu, 17 Dec 2026 10:10:05 GMT",
+  "published_utc": "2026-12-17T10:10:05.310535+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-16-pb-pm",
   "title": "Punchbowl PM — Wed Dec 16",
   "description": "Punchbowl PM: Is this the end?",
@@ -669,16 +680,5 @@
   "seconds": 1358,
   "pubDate": "Thu, 03 Dec 2026 10:11:38 GMT",
   "published_utc": "2026-12-03T10:11:38.023242+00:00"
- },
- {
-  "guid": "nlpod-2026-12-02-pb-pm",
-  "title": "Punchbowl PM — Wed Dec 2",
-  "description": "Punchbowl PM: A funding deal is coming together",
-  "path": "episodes/nlpod-2026-12-02-pb-pm.mp3",
-  "length": 6757392,
-  "duration": "00:14:05",
-  "seconds": 845,
-  "pubDate": "Thu, 03 Dec 2026 09:48:08 GMT",
-  "published_utc": "2026-12-03T09:48:08.421678+00:00"
  }
 ]
