@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-18-pm-pulse",
+  "title": "PM Pulse — Fri Dec 18",
+  "description": "PM Pulse: The PM Pulse 112",
+  "path": "episodes/nlpod-2026-12-18-pm-pulse.mp3",
+  "length": 4739661,
+  "duration": "00:09:52",
+  "seconds": 592,
+  "pubDate": "Fri, 18 Dec 2026 10:58:29 GMT",
+  "published_utc": "2026-12-18T10:58:29.402512+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-18-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Fri Dec 18",
   "description": "Punchbowl AM: Congress is still here! / Inside Congress: GOP’s break with Trump fuels Dem oversight",
@@ -669,16 +680,5 @@
   "seconds": 517,
   "pubDate": "Fri, 04 Dec 2026 10:58:53 GMT",
   "published_utc": "2026-12-04T10:58:53.717996+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Fri Dec 4",
-  "description": "Punchbowl AM: Can the House pass a megabill? / Inside Congress: What's next for Huang and Lutnick",
-  "path": "episodes/nlpod-2026-12-04-morning.mp3",
-  "length": 10185579,
-  "duration": "00:21:13",
-  "seconds": 1273,
-  "pubDate": "Fri, 04 Dec 2026 10:10:19 GMT",
-  "published_utc": "2026-12-04T10:10:19.446302+00:00"
  }
 ]
