@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-18-playbook-am",
+  "title": "Playbook AM — Fri Dec 18",
+  "description": "Playbook AM: The long tail of Trump’s veto",
+  "path": "episodes/nlpod-2026-12-18-playbook-am.mp3",
+  "length": 5994384,
+  "duration": "00:12:29",
+  "seconds": 749,
+  "pubDate": "Fri, 18 Dec 2026 11:07:39 GMT",
+  "published_utc": "2026-12-18T11:07:39.563363+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-18-pm-pulse",
   "title": "PM Pulse — Fri Dec 18",
   "description": "PM Pulse: The PM Pulse 112",
@@ -669,16 +680,5 @@
   "seconds": 637,
   "pubDate": "Fri, 04 Dec 2026 11:12:58 GMT",
   "published_utc": "2026-12-04T11:12:58.027001+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-pm-pulse",
-  "title": "PM Pulse — Fri Dec 4",
-  "description": "PM Pulse: The PM Pulse 102",
-  "path": "episodes/nlpod-2026-12-04-pm-pulse.mp3",
-  "length": 4135436,
-  "duration": "00:08:37",
-  "seconds": 517,
-  "pubDate": "Fri, 04 Dec 2026 10:58:53 GMT",
-  "published_utc": "2026-12-04T10:58:53.717996+00:00"
  }
 ]
