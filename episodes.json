@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-18-playbook-pm",
+  "title": "Playbook PM — Fri Dec 18",
+  "description": "Playbook PM: Susie Wiles’ book talk",
+  "path": "episodes/nlpod-2026-12-18-playbook-pm.mp3",
+  "length": 3585168,
+  "duration": "00:07:28",
+  "seconds": 448,
+  "pubDate": "Fri, 18 Dec 2026 18:44:12 GMT",
+  "published_utc": "2026-12-18T18:44:12.546657+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-18-playbook-am",
   "title": "Playbook AM — Fri Dec 18",
   "description": "Playbook AM: The long tail of Trump’s veto",
@@ -658,27 +669,5 @@
   "seconds": 556,
   "pubDate": "Sat, 05 Dec 2026 03:21:30 GMT",
   "published_utc": "2026-12-05T03:21:30.638604+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-pb-midday",
-  "title": "Punchbowl Midday — Fri Dec 4",
-  "description": "Punchbowl Midday: The dueling GOP stock bills",
-  "path": "episodes/nlpod-2026-12-04-pb-midday.mp3",
-  "length": 4632148,
-  "duration": "00:09:39",
-  "seconds": 579,
-  "pubDate": "Fri, 04 Dec 2026 18:42:30 GMT",
-  "published_utc": "2026-12-04T18:42:30.116513+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-playbook-am",
-  "title": "Playbook AM — Fri Dec 4",
-  "description": "Playbook AM: Vance gets veeped",
-  "path": "episodes/nlpod-2026-12-04-playbook-am.mp3",
-  "length": 5095439,
-  "duration": "00:10:37",
-  "seconds": 637,
-  "pubDate": "Fri, 04 Dec 2026 11:12:58 GMT",
-  "published_utc": "2026-12-04T11:12:58.027001+00:00"
  }
 ]
