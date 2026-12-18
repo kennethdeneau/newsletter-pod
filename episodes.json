@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-18-pb-midday",
+  "title": "Punchbowl Midday — Fri Dec 18",
+  "description": "Punchbowl Midday: Farm is done, but hurdles remain",
+  "path": "episodes/nlpod-2026-12-18-pb-midday.mp3",
+  "length": 4281365,
+  "duration": "00:08:55",
+  "seconds": 535,
+  "pubDate": "Fri, 18 Dec 2026 18:58:54 GMT",
+  "published_utc": "2026-12-18T18:58:54.591220+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-18-playbook-pm",
   "title": "Playbook PM — Fri Dec 18",
   "description": "Playbook PM: Susie Wiles’ book talk",
