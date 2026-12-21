@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>PM Pulse — Mon Dec 21</title>
+      <description>PM Pulse: The PM Pulse 113</description>
+      <pubDate>Mon, 21 Dec 2026 10:58:27 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-21-pm-pulse</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-21-pm-pulse.mp3" length="4877901" type="audio/mpeg"/>
+      <itunes:duration>00:10:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Punchbowl PM — Fri Dec 18</title>
       <description>Punchbowl PM: What Jeffries told House Democrats</description>
       <pubDate>Fri, 18 Dec 2026 22:29:53 GMT</pubDate>
@@ -548,42 +557,6 @@
       <guid isPermaLink="false">nlpod-2026-12-07-playbook-am</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-07-playbook-am.mp3" length="4542479" type="audio/mpeg"/>
       <itunes:duration>00:09:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>PM Pulse — Mon Dec 7</title>
-      <description>PM Pulse: The PM Pulse 103</description>
-      <pubDate>Mon, 07 Dec 2026 10:58:02 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-07-pm-pulse</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-07-pm-pulse.mp3" length="5389964" type="audio/mpeg"/>
-      <itunes:duration>00:11:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning: Punchbowl AM + Inside Congress — Mon Dec 7</title>
-      <description>Punchbowl AM: Is the megabill alive? / Inside Congress: Inside Chuck Schumer’s long goodbye</description>
-      <pubDate>Mon, 07 Dec 2026 10:04:36 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-07-morning</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-07-morning.mp3" length="11931435" type="audio/mpeg"/>
-      <itunes:duration>00:24:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl PM — Fri Dec 4</title>
-      <description>Punchbowl PM: The Punch Power Matrix</description>
-      <pubDate>Sat, 05 Dec 2026 03:21:44 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-04-pb-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-04-pb-pm.mp3" length="1816080" type="audio/mpeg"/>
-      <itunes:duration>00:03:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook PM — Fri Dec 4</title>
-      <description>Playbook PM: The jobs market stalls out</description>
-      <pubDate>Sat, 05 Dec 2026 03:21:30 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-04-playbook-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-04-playbook-pm.mp3" length="4445327" type="audio/mpeg"/>
-      <itunes:duration>00:09:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

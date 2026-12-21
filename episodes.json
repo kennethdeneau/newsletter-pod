@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-21-pm-pulse",
+  "title": "PM Pulse — Mon Dec 21",
+  "description": "PM Pulse: The PM Pulse 113",
+  "path": "episodes/nlpod-2026-12-21-pm-pulse.mp3",
+  "length": 4877901,
+  "duration": "00:10:10",
+  "seconds": 610,
+  "pubDate": "Mon, 21 Dec 2026 10:58:27 GMT",
+  "published_utc": "2026-12-21T10:58:27.742673+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-18-pb-pm",
   "title": "Punchbowl PM — Fri Dec 18",
   "description": "Punchbowl PM: What Jeffries told House Democrats",
@@ -647,49 +658,5 @@
   "seconds": 568,
   "pubDate": "Mon, 07 Dec 2026 11:11:46 GMT",
   "published_utc": "2026-12-07T11:11:46.629331+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-pm-pulse",
-  "title": "PM Pulse — Mon Dec 7",
-  "description": "PM Pulse: The PM Pulse 103",
-  "path": "episodes/nlpod-2026-12-07-pm-pulse.mp3",
-  "length": 5389964,
-  "duration": "00:11:14",
-  "seconds": 674,
-  "pubDate": "Mon, 07 Dec 2026 10:58:02 GMT",
-  "published_utc": "2026-12-07T10:58:02.445657+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Mon Dec 7",
-  "description": "Punchbowl AM: Is the megabill alive? / Inside Congress: Inside Chuck Schumer’s long goodbye",
-  "path": "episodes/nlpod-2026-12-07-morning.mp3",
-  "length": 11931435,
-  "duration": "00:24:51",
-  "seconds": 1491,
-  "pubDate": "Mon, 07 Dec 2026 10:04:36 GMT",
-  "published_utc": "2026-12-07T10:04:36.885355+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-pb-pm",
-  "title": "Punchbowl PM — Fri Dec 4",
-  "description": "Punchbowl PM: The Punch Power Matrix",
-  "path": "episodes/nlpod-2026-12-04-pb-pm.mp3",
-  "length": 1816080,
-  "duration": "00:03:47",
-  "seconds": 227,
-  "pubDate": "Sat, 05 Dec 2026 03:21:44 GMT",
-  "published_utc": "2026-12-05T03:21:44.118880+00:00"
- },
- {
-  "guid": "nlpod-2026-12-04-playbook-pm",
-  "title": "Playbook PM — Fri Dec 4",
-  "description": "Playbook PM: The jobs market stalls out",
-  "path": "episodes/nlpod-2026-12-04-playbook-pm.mp3",
-  "length": 4445327,
-  "duration": "00:09:16",
-  "seconds": 556,
-  "pubDate": "Sat, 05 Dec 2026 03:21:30 GMT",
-  "published_utc": "2026-12-05T03:21:30.638604+00:00"
  }
 ]
