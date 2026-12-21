@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-21-playbook-pm",
+  "title": "Playbook PM — Mon Dec 21",
+  "description": "Playbook PM: Poll: Dem voters are still angry",
+  "path": "episodes/nlpod-2026-12-21-playbook-pm.mp3",
+  "length": 3856464,
+  "duration": "00:08:02",
+  "seconds": 482,
+  "pubDate": "Mon, 21 Dec 2026 19:04:48 GMT",
+  "published_utc": "2026-12-21T19:04:48.582978+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-21-playbook-am",
   "title": "Playbook AM — Mon Dec 21",
   "description": "Playbook AM: Trump’s OGs return",
@@ -658,16 +669,5 @@
   "seconds": 460,
   "pubDate": "Mon, 07 Dec 2026 19:52:13 GMT",
   "published_utc": "2026-12-07T19:52:13.238886+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-pb-midday",
-  "title": "Punchbowl Midday — Mon Dec 7",
-  "description": "Punchbowl Midday: House tries to avoid getting jammed",
-  "path": "episodes/nlpod-2026-12-07-pb-midday.mp3",
-  "length": 3971668,
-  "duration": "00:08:16",
-  "seconds": 496,
-  "pubDate": "Mon, 07 Dec 2026 18:14:46 GMT",
-  "published_utc": "2026-12-07T18:14:46.594049+00:00"
  }
 ]
