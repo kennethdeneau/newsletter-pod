@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Morning: Punchbowl AM + Inside Congress — Mon Dec 21</title>
+      <description>Punchbowl AM: One day more / Inside Congress: House GOP turns to chip curbs on way out</description>
+      <pubDate>Mon, 21 Dec 2026 11:06:22 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-21-morning</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-21-morning.mp3" length="10157164" type="audio/mpeg"/>
+      <itunes:duration>00:21:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PM Pulse — Mon Dec 21</title>
       <description>PM Pulse: The PM Pulse 113</description>
       <pubDate>Mon, 21 Dec 2026 10:58:27 GMT</pubDate>
