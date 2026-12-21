@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-21-playbook-am",
+  "title": "Playbook AM — Mon Dec 21",
+  "description": "Playbook AM: Trump’s OGs return",
+  "path": "episodes/nlpod-2026-12-21-playbook-am.mp3",
+  "length": 4706448,
+  "duration": "00:09:48",
+  "seconds": 588,
+  "pubDate": "Mon, 21 Dec 2026 11:14:31 GMT",
+  "published_utc": "2026-12-21T11:14:31.265047+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-21-morning",
   "title": "Morning: Punchbowl AM + Inside Congress — Mon Dec 21",
   "description": "Punchbowl AM: One day more / Inside Congress: House GOP turns to chip curbs on way out",
@@ -658,16 +669,5 @@
   "seconds": 496,
   "pubDate": "Mon, 07 Dec 2026 18:14:46 GMT",
   "published_utc": "2026-12-07T18:14:46.594049+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-playbook-am",
-  "title": "Playbook AM — Mon Dec 7",
-  "description": "Playbook AM: Waiting for AOC",
-  "path": "episodes/nlpod-2026-12-07-playbook-am.mp3",
-  "length": 4542479,
-  "duration": "00:09:28",
-  "seconds": 568,
-  "pubDate": "Mon, 07 Dec 2026 11:11:46 GMT",
-  "published_utc": "2026-12-07T11:11:46.629331+00:00"
  }
 ]
