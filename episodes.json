@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-22-pm-pulse",
+  "title": "PM Pulse — Tue Dec 22",
+  "description": "PM Pulse: The PM Pulse 114",
+  "path": "episodes/nlpod-2026-12-22-pm-pulse.mp3",
+  "length": 4214925,
+  "duration": "00:08:47",
+  "seconds": 527,
+  "pubDate": "Tue, 22 Dec 2026 11:07:43 GMT",
+  "published_utc": "2026-12-22T11:07:43.784374+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-21-playbook-pm",
   "title": "Playbook PM — Mon Dec 21",
   "description": "Playbook PM: Poll: Dem voters are still angry",
@@ -625,49 +636,5 @@
   "seconds": 667,
   "pubDate": "Tue, 08 Dec 2026 11:12:43 GMT",
   "published_utc": "2026-12-08T11:12:43.285901+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-pm-pulse",
-  "title": "PM Pulse — Tue Dec 8",
-  "description": "PM Pulse: The PM Pulse 104",
-  "path": "episodes/nlpod-2026-12-08-pm-pulse.mp3",
-  "length": 4061324,
-  "duration": "00:08:28",
-  "seconds": 508,
-  "pubDate": "Tue, 08 Dec 2026 11:00:00 GMT",
-  "published_utc": "2026-12-08T11:00:00.039086+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Tue Dec 8",
-  "description": "Punchbowl AM: One last round of House GOP vs. Senate Republicans / Inside Congress: Thune seeks time as House eyes skinny stopgap",
-  "path": "episodes/nlpod-2026-12-08-morning.mp3",
-  "length": 10065387,
-  "duration": "00:20:58",
-  "seconds": 1258,
-  "pubDate": "Tue, 08 Dec 2026 10:04:29 GMT",
-  "published_utc": "2026-12-08T10:04:29.890616+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-pb-pm",
-  "title": "Punchbowl PM — Mon Dec 7",
-  "description": "Punchbowl PM: The Senate-House crash",
-  "path": "episodes/nlpod-2026-12-07-pb-pm.mp3",
-  "length": 5175312,
-  "duration": "00:10:47",
-  "seconds": 647,
-  "pubDate": "Mon, 07 Dec 2026 23:03:32 GMT",
-  "published_utc": "2026-12-07T23:03:32.291445+00:00"
- },
- {
-  "guid": "nlpod-2026-12-07-playbook-pm",
-  "title": "Playbook PM — Mon Dec 7",
-  "description": "Playbook PM: DSA's data center playbook",
-  "path": "episodes/nlpod-2026-12-07-playbook-pm.mp3",
-  "length": 3677327,
-  "duration": "00:07:40",
-  "seconds": 460,
-  "pubDate": "Mon, 07 Dec 2026 19:52:13 GMT",
-  "published_utc": "2026-12-07T19:52:13.238886+00:00"
  }
 ]
