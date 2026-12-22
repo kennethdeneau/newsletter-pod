@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Inside Congress — Tue Dec 22</title>
+      <description>Inside Congress: GOP braces for a long winter</description>
+      <pubDate>Tue, 22 Dec 2026 11:30:31 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-22-ic</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-22-ic.mp3" length="3702868" type="audio/mpeg"/>
+      <itunes:duration>00:07:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook AM — Tue Dec 22</title>
       <description>Playbook AM: Dark horse or Trojan horse?</description>
       <pubDate>Tue, 22 Dec 2026 11:14:20 GMT</pubDate>
