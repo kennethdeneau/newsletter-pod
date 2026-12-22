@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-22-playbook-am",
+  "title": "Playbook AM — Tue Dec 22",
+  "description": "Playbook AM: Dark horse or Trojan horse?",
+  "path": "episodes/nlpod-2026-12-22-playbook-am.mp3",
+  "length": 4959888,
+  "duration": "00:10:20",
+  "seconds": 620,
+  "pubDate": "Tue, 22 Dec 2026 11:14:20 GMT",
+  "published_utc": "2026-12-22T11:14:20.740736+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-22-pm-pulse",
   "title": "PM Pulse — Tue Dec 22",
   "description": "PM Pulse: The PM Pulse 114",
@@ -625,16 +636,5 @@
   "seconds": 660,
   "pubDate": "Tue, 08 Dec 2026 18:09:45 GMT",
   "published_utc": "2026-12-08T18:09:45.871885+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-playbook-am",
-  "title": "Playbook AM — Tue Dec 8",
-  "description": "Playbook AM: Pelosi’s last ‘clarion call’",
-  "path": "episodes/nlpod-2026-12-08-playbook-am.mp3",
-  "length": 5336591,
-  "duration": "00:11:07",
-  "seconds": 667,
-  "pubDate": "Tue, 08 Dec 2026 11:12:43 GMT",
-  "published_utc": "2026-12-08T11:12:43.285901+00:00"
  }
 ]
