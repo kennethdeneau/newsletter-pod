@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-22-playbook-pm",
+  "title": "Playbook PM — Tue Dec 22",
+  "description": "Playbook PM: Buttigieg’s quiet South Carolina visit",
+  "path": "episodes/nlpod-2026-12-22-playbook-pm.mp3",
+  "length": 3518544,
+  "duration": "00:07:20",
+  "seconds": 440,
+  "pubDate": "Tue, 22 Dec 2026 19:31:58 GMT",
+  "published_utc": "2026-12-22T19:31:58.151901+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-22-pb-am",
   "title": "Punchbowl AM — Tue Dec 22",
   "description": "Punchbowl AM: Seven takeaways from the 119th",
@@ -647,16 +658,5 @@
   "seconds": 464,
   "pubDate": "Tue, 08 Dec 2026 20:59:33 GMT",
   "published_utc": "2026-12-08T20:59:33.318240+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-pb-midday",
-  "title": "Punchbowl Midday — Tue Dec 8",
-  "description": "Punchbowl Midday: The House makes the first move",
-  "path": "episodes/nlpod-2026-12-08-pb-midday.mp3",
-  "length": 5277652,
-  "duration": "00:11:00",
-  "seconds": 660,
-  "pubDate": "Tue, 08 Dec 2026 18:09:45 GMT",
-  "published_utc": "2026-12-08T18:09:45.871885+00:00"
  }
 ]
