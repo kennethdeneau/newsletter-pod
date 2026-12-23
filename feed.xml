@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Punchbowl AM — Wed Dec 23</title>
+      <description>Punchbowl AM: 7 things to watch in the 120th</description>
+      <pubDate>Wed, 23 Dec 2026 11:53:48 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-23-pb-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-23-pb-am.mp3" length="6119953" type="audio/mpeg"/>
+      <itunes:duration>00:12:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Inside Congress — Wed Dec 23</title>
       <description>Inside Congress: Warren pitches Senate ethics shake-up</description>
       <pubDate>Wed, 23 Dec 2026 11:30:31 GMT</pubDate>
@@ -539,33 +548,6 @@
       <guid isPermaLink="false">nlpod-2026-12-09-pb-am</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-pb-am.mp3" length="6181392" type="audio/mpeg"/>
       <itunes:duration>00:12:53</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>PM Pulse — Wed Dec 9</title>
-      <description>PM Pulse: The PM Pulse 105</description>
-      <pubDate>Wed, 09 Dec 2026 11:43:22 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-09-pm-pulse</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-pm-pulse.mp3" length="3257420" type="audio/mpeg"/>
-      <itunes:duration>00:06:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook AM — Wed Dec 9</title>
-      <description>Playbook AM: Zelenskyy: Trump doesn’t want Ukraine to win</description>
-      <pubDate>Wed, 09 Dec 2026 11:41:55 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-09-playbook-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-playbook-am.mp3" length="5087759" type="audio/mpeg"/>
-      <itunes:duration>00:10:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Inside Congress — Wed Dec 9</title>
-      <description>Inside Congress: Chambers race on rival funding plans</description>
-      <pubDate>Wed, 09 Dec 2026 11:41:17 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-09-ic</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-09-ic.mp3" length="5861331" type="audio/mpeg"/>
-      <itunes:duration>00:12:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
