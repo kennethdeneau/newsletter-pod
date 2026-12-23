@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-23-pm-pulse",
+  "title": "PM Pulse — Wed Dec 23",
+  "description": "PM Pulse: The PM Pulse 115",
+  "path": "episodes/nlpod-2026-12-23-pm-pulse.mp3",
+  "length": 4834317,
+  "duration": "00:10:04",
+  "seconds": 604,
+  "pubDate": "Wed, 23 Dec 2026 10:58:32 GMT",
+  "published_utc": "2026-12-23T10:58:32.664305+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-22-playbook-pm",
   "title": "Playbook PM — Tue Dec 22",
   "description": "Playbook PM: Buttigieg’s quiet South Carolina visit",
@@ -636,27 +647,5 @@
   "seconds": 733,
   "pubDate": "Wed, 09 Dec 2026 11:41:17 GMT",
   "published_utc": "2026-12-09T11:41:17.378812+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-pb-pm",
-  "title": "Punchbowl PM — Tue Dec 8",
-  "description": "Punchbowl PM: The Senate tries to jam the House",
-  "path": "episodes/nlpod-2026-12-08-pb-pm.mp3",
-  "length": 6237648,
-  "duration": "00:13:00",
-  "seconds": 780,
-  "pubDate": "Tue, 08 Dec 2026 23:50:39 GMT",
-  "published_utc": "2026-12-08T23:50:39.898609+00:00"
- },
- {
-  "guid": "nlpod-2026-12-08-playbook-pm",
-  "title": "Playbook PM — Tue Dec 8",
-  "description": "Playbook PM: AOC answers the question",
-  "path": "episodes/nlpod-2026-12-08-playbook-pm.mp3",
-  "length": 3710543,
-  "duration": "00:07:44",
-  "seconds": 464,
-  "pubDate": "Tue, 08 Dec 2026 20:59:33 GMT",
-  "published_utc": "2026-12-08T20:59:33.318240+00:00"
  }
 ]
