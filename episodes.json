@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-23-playbook-pm",
+  "title": "Playbook PM — Wed Dec 23",
+  "description": "Playbook PM: Inflation stays home for the holidays",
+  "path": "episodes/nlpod-2026-12-23-playbook-pm.mp3",
+  "length": 3073104,
+  "duration": "00:06:24",
+  "seconds": 384,
+  "pubDate": "Wed, 23 Dec 2026 19:44:53 GMT",
+  "published_utc": "2026-12-23T19:44:53.563037+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-23-pb-am",
   "title": "Punchbowl AM — Wed Dec 23",
   "description": "Punchbowl AM: 7 things to watch in the 120th",
@@ -614,38 +625,5 @@
   "seconds": 586,
   "pubDate": "Wed, 09 Dec 2026 22:55:36 GMT",
   "published_utc": "2026-12-09T22:55:36.582034+00:00"
- },
- {
-  "guid": "nlpod-2026-12-09-playbook-pm",
-  "title": "Playbook PM — Wed Dec 9",
-  "description": "Playbook PM: SCOTUS torn on 3rd-country deportations",
-  "path": "episodes/nlpod-2026-12-09-playbook-pm.mp3",
-  "length": 4015247,
-  "duration": "00:08:22",
-  "seconds": 502,
-  "pubDate": "Wed, 09 Dec 2026 19:12:35 GMT",
-  "published_utc": "2026-12-09T19:12:35.370369+00:00"
- },
- {
-  "guid": "nlpod-2026-12-09-pb-midday",
-  "title": "Punchbowl Midday — Wed Dec 9",
-  "description": "Punchbowl Midday: Johnson, Thune continue down divergent paths",
-  "path": "episodes/nlpod-2026-12-09-pb-midday.mp3",
-  "length": 6378580,
-  "duration": "00:13:17",
-  "seconds": 797,
-  "pubDate": "Wed, 09 Dec 2026 18:03:43 GMT",
-  "published_utc": "2026-12-09T18:03:43.062793+00:00"
- },
- {
-  "guid": "nlpod-2026-12-09-pb-am",
-  "title": "Punchbowl AM — Wed Dec 9",
-  "description": "Punchbowl AM: Decision day for Hill leaders",
-  "path": "episodes/nlpod-2026-12-09-pb-am.mp3",
-  "length": 6181392,
-  "duration": "00:12:53",
-  "seconds": 773,
-  "pubDate": "Wed, 09 Dec 2026 16:37:24 GMT",
-  "published_utc": "2026-12-09T16:37:24.201034+00:00"
  }
 ]
