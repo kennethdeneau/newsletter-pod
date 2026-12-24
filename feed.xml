@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Thu Dec 24</title>
+      <description>Playbook AM: Another 2028 debate: Values vs. winning</description>
+      <pubDate>Thu, 24 Dec 2026 11:30:57 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-24-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-24-playbook-am.mp3" length="4952208" type="audio/mpeg"/>
+      <itunes:duration>00:10:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Inside Congress — Thu Dec 24</title>
       <description>Inside Congress: These states are up and down on the Hill</description>
       <pubDate>Thu, 24 Dec 2026 11:30:31 GMT</pubDate>
