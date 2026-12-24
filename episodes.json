@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-24-playbook-pm",
+  "title": "Playbook PM — Thu Dec 24",
+  "description": "Playbook PM: 2028’s ‘New Mexico-sized vacuum’",
+  "path": "episodes/nlpod-2026-12-24-playbook-pm.mp3",
+  "length": 4913808,
+  "duration": "00:10:14",
+  "seconds": 614,
+  "pubDate": "Thu, 24 Dec 2026 18:07:35 GMT",
+  "published_utc": "2026-12-24T18:07:35.660597+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-24-playbook-am",
   "title": "Playbook AM — Thu Dec 24",
   "description": "Playbook AM: Another 2028 debate: Values vs. winning",
@@ -603,16 +614,5 @@
   "seconds": 506,
   "pubDate": "Thu, 10 Dec 2026 18:56:12 GMT",
   "published_utc": "2026-12-10T18:56:12.469170+00:00"
- },
- {
-  "guid": "nlpod-2026-12-10-pb-midday",
-  "title": "Punchbowl Midday — Thu Dec 10",
-  "description": "Punchbowl Midday: The Senate is taking the life raft",
-  "path": "episodes/nlpod-2026-12-10-pb-midday.mp3",
-  "length": 3408533,
-  "duration": "00:07:06",
-  "seconds": 426,
-  "pubDate": "Thu, 10 Dec 2026 17:48:56 GMT",
-  "published_utc": "2026-12-10T17:48:56.298945+00:00"
  }
 ]
