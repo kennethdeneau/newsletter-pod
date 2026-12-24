@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-24-pm-pulse",
+  "title": "PM Pulse — Thu Dec 24",
+  "description": "PM Pulse: The PM Pulse 116",
+  "path": "episodes/nlpod-2026-12-24-pm-pulse.mp3",
+  "length": 4867725,
+  "duration": "00:10:08",
+  "seconds": 608,
+  "pubDate": "Thu, 24 Dec 2026 11:06:11 GMT",
+  "published_utc": "2026-12-24T11:06:11.372415+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-23-playbook-pm",
   "title": "Playbook PM — Wed Dec 23",
   "description": "Playbook PM: Inflation stays home for the holidays",
@@ -592,38 +603,5 @@
   "seconds": 669,
   "pubDate": "Thu, 10 Dec 2026 11:09:42 GMT",
   "published_utc": "2026-12-10T11:09:42.366879+00:00"
- },
- {
-  "guid": "nlpod-2026-12-10-pm-pulse",
-  "title": "PM Pulse — Thu Dec 10",
-  "description": "PM Pulse: The PM Pulse 106",
-  "path": "episodes/nlpod-2026-12-10-pm-pulse.mp3",
-  "length": 2929677,
-  "duration": "00:06:06",
-  "seconds": 366,
-  "pubDate": "Thu, 10 Dec 2026 10:58:14 GMT",
-  "published_utc": "2026-12-10T10:58:14.895129+00:00"
- },
- {
-  "guid": "nlpod-2026-12-10-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Thu Dec 10",
-  "description": "Punchbowl AM: The House beats the Senate / Inside Congress: GOP infighting jams the year-end agenda",
-  "path": "episodes/nlpod-2026-12-10-morning.mp3",
-  "length": 11255788,
-  "duration": "00:23:27",
-  "seconds": 1407,
-  "pubDate": "Thu, 10 Dec 2026 10:02:55 GMT",
-  "published_utc": "2026-12-10T10:02:55.787191+00:00"
- },
- {
-  "guid": "nlpod-2026-12-09-pb-pm",
-  "title": "Punchbowl PM — Wed Dec 9",
-  "description": "Punchbowl PM: House pulls ahead",
-  "path": "episodes/nlpod-2026-12-09-pb-pm.mp3",
-  "length": 4685904,
-  "duration": "00:09:46",
-  "seconds": 586,
-  "pubDate": "Wed, 09 Dec 2026 22:55:36 GMT",
-  "published_utc": "2026-12-09T22:55:36.582034+00:00"
  }
 ]
