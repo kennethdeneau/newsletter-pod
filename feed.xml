@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Playbook AM — Fri Dec 25</title>
+      <description>Playbook AM: The private holiday talks shaping 2028</description>
+      <pubDate>Fri, 25 Dec 2026 14:46:26 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-25-playbook-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-25-playbook-am.mp3" length="4278864" type="audio/mpeg"/>
+      <itunes:duration>00:08:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook PM — Thu Dec 24</title>
       <description>Playbook PM: 2028’s ‘New Mexico-sized vacuum’</description>
       <pubDate>Thu, 24 Dec 2026 18:07:35 GMT</pubDate>
@@ -476,51 +485,6 @@
       <guid isPermaLink="false">nlpod-2026-12-11-pb-midday</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-11-pb-midday.mp3" length="5211221" type="audio/mpeg"/>
       <itunes:duration>00:10:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook AM — Fri Dec 11</title>
-      <description>Playbook AM: ‘Succession’: White House edition</description>
-      <pubDate>Fri, 11 Dec 2026 11:13:51 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-11-playbook-am</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-11-playbook-am.mp3" length="5584848" type="audio/mpeg"/>
-      <itunes:duration>00:11:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>PM Pulse — Fri Dec 11</title>
-      <description>PM Pulse: The PM Pulse 107</description>
-      <pubDate>Fri, 11 Dec 2026 10:58:17 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-11-pm-pulse</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-11-pm-pulse.mp3" length="3585165" type="audio/mpeg"/>
-      <itunes:duration>00:07:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning: Punchbowl AM + Inside Congress — Fri Dec 11</title>
-      <description>Punchbowl AM: Thune’s dilemma / Inside Congress: The bill Thune says he will leave behind</description>
-      <pubDate>Fri, 11 Dec 2026 10:08:49 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-11-morning</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-11-morning.mp3" length="10372588" type="audio/mpeg"/>
-      <itunes:duration>00:21:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl PM — Thu Dec 10</title>
-      <description>Punchbowl PM: Johnson vows to try again</description>
-      <pubDate>Thu, 10 Dec 2026 22:49:05 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-10-pb-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-10-pb-pm.mp3" length="3590161" type="audio/mpeg"/>
-      <itunes:duration>00:07:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook PM — Thu Dec 10</title>
-      <description>Playbook PM: Is everyone a populist now?</description>
-      <pubDate>Thu, 10 Dec 2026 18:56:12 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-10-playbook-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-10-playbook-pm.mp3" length="4048464" type="audio/mpeg"/>
-      <itunes:duration>00:08:26</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
