@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-28-pm-pulse",
+  "title": "PM Pulse — Mon Dec 28",
+  "description": "PM Pulse: The PM Pulse 117",
+  "path": "episodes/nlpod-2026-12-28-pm-pulse.mp3",
+  "length": 3121677,
+  "duration": "00:06:30",
+  "seconds": 390,
+  "pubDate": "Mon, 28 Dec 2026 11:05:47 GMT",
+  "published_utc": "2026-12-28T11:05:47.734966+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-25-playbook-am",
   "title": "Playbook AM — Fri Dec 25",
   "description": "Playbook AM: The private holiday talks shaping 2028",
@@ -515,60 +526,5 @@
   "seconds": 560,
   "pubDate": "Mon, 14 Dec 2026 11:14:24 GMT",
   "published_utc": "2026-12-14T11:14:24.712644+00:00"
- },
- {
-  "guid": "nlpod-2026-12-14-pm-pulse",
-  "title": "PM Pulse — Mon Dec 14",
-  "description": "PM Pulse: The PM Pulse 108",
-  "path": "episodes/nlpod-2026-12-14-pm-pulse.mp3",
-  "length": 3387981,
-  "duration": "00:07:03",
-  "seconds": 423,
-  "pubDate": "Mon, 14 Dec 2026 10:58:17 GMT",
-  "published_utc": "2026-12-14T10:58:17.587755+00:00"
- },
- {
-  "guid": "nlpod-2026-12-14-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Mon Dec 14",
-  "description": "Punchbowl AM: What else can Congress do? / Inside Congress: Year-end bills wait on defense deal",
-  "path": "episodes/nlpod-2026-12-14-morning.mp3",
-  "length": 9102316,
-  "duration": "00:18:58",
-  "seconds": 1138,
-  "pubDate": "Mon, 14 Dec 2026 10:01:02 GMT",
-  "published_utc": "2026-12-14T10:01:02.407465+00:00"
- },
- {
-  "guid": "nlpod-2026-12-11-pb-pm",
-  "title": "Punchbowl PM — Fri Dec 11",
-  "description": "Punchbowl PM: Senate on a glidepath",
-  "path": "episodes/nlpod-2026-12-11-pb-pm.mp3",
-  "length": 4834321,
-  "duration": "00:10:04",
-  "seconds": 604,
-  "pubDate": "Fri, 11 Dec 2026 22:30:46 GMT",
-  "published_utc": "2026-12-11T22:30:46.375699+00:00"
- },
- {
-  "guid": "nlpod-2026-12-11-playbook-pm",
-  "title": "Playbook PM — Fri Dec 11",
-  "description": "Playbook PM: Congress’ end-of-year pile-up",
-  "path": "episodes/nlpod-2026-12-11-playbook-pm.mp3",
-  "length": 4624464,
-  "duration": "00:09:38",
-  "seconds": 578,
-  "pubDate": "Fri, 11 Dec 2026 18:54:54 GMT",
-  "published_utc": "2026-12-11T18:54:54.061510+00:00"
- },
- {
-  "guid": "nlpod-2026-12-11-pb-midday",
-  "title": "Punchbowl Midday — Fri Dec 11",
-  "description": "Punchbowl Midday: The shutdown is coming to an end",
-  "path": "episodes/nlpod-2026-12-11-pb-midday.mp3",
-  "length": 5211221,
-  "duration": "00:10:51",
-  "seconds": 651,
-  "pubDate": "Fri, 11 Dec 2026 18:27:29 GMT",
-  "published_utc": "2026-12-11T18:27:29.370212+00:00"
  }
 ]
