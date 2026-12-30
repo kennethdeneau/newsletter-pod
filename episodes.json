@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-30-pm-pulse",
+  "title": "PM Pulse — Wed Dec 30",
+  "description": "PM Pulse: The PM Pulse 119",
+  "path": "episodes/nlpod-2026-12-30-pm-pulse.mp3",
+  "length": 5144205,
+  "duration": "00:10:43",
+  "seconds": 643,
+  "pubDate": "Wed, 30 Dec 2026 10:58:41 GMT",
+  "published_utc": "2026-12-30T10:58:41.755578+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-29-playbook-am",
   "title": "Playbook AM — Tue Dec 29",
   "description": "Playbook AM: Two words on Cuba",
@@ -427,60 +438,5 @@
   "seconds": 692,
   "pubDate": "Wed, 16 Dec 2026 11:06:58 GMT",
   "published_utc": "2026-12-16T11:06:58.521837+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-pm-pulse",
-  "title": "PM Pulse — Wed Dec 16",
-  "description": "PM Pulse: The PM Pulse 110",
-  "path": "episodes/nlpod-2026-12-16-pm-pulse.mp3",
-  "length": 4506765,
-  "duration": "00:09:23",
-  "seconds": 563,
-  "pubDate": "Wed, 16 Dec 2026 10:58:19 GMT",
-  "published_utc": "2026-12-16T10:58:19.079833+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Wed Dec 16",
-  "description": "Punchbowl AM: Lawmakers ask: Now what? / Inside Congress: Dems take on Trump’s spending ploys",
-  "path": "episodes/nlpod-2026-12-16-morning.mp3",
-  "length": 10449196,
-  "duration": "00:21:46",
-  "seconds": 1306,
-  "pubDate": "Wed, 16 Dec 2026 10:02:50 GMT",
-  "published_utc": "2026-12-16T10:02:50.175420+00:00"
- },
- {
-  "guid": "nlpod-2026-12-15-pb-pm",
-  "title": "Punchbowl PM — Tue Dec 15",
-  "description": "Punchbowl PM: A humiliating day for House GOP leadership",
-  "path": "episodes/nlpod-2026-12-15-pb-pm.mp3",
-  "length": 3027025,
-  "duration": "00:06:18",
-  "seconds": 378,
-  "pubDate": "Tue, 15 Dec 2026 23:10:40 GMT",
-  "published_utc": "2026-12-15T23:10:40.404461+00:00"
- },
- {
-  "guid": "nlpod-2026-12-15-playbook-pm",
-  "title": "Playbook PM — Tue Dec 15",
-  "description": "Playbook PM: What’s not on the G20 agenda",
-  "path": "episodes/nlpod-2026-12-15-playbook-pm.mp3",
-  "length": 4995600,
-  "duration": "00:10:24",
-  "seconds": 624,
-  "pubDate": "Tue, 15 Dec 2026 18:42:33 GMT",
-  "published_utc": "2026-12-15T18:42:33.888880+00:00"
- },
- {
-  "guid": "nlpod-2026-12-15-pb-midday",
-  "title": "Punchbowl Midday — Tue Dec 15",
-  "description": "Punchbowl Midday: FISA looks cooked",
-  "path": "episodes/nlpod-2026-12-15-pb-midday.mp3",
-  "length": 5229077,
-  "duration": "00:10:54",
-  "seconds": 654,
-  "pubDate": "Tue, 15 Dec 2026 17:41:57 GMT",
-  "published_utc": "2026-12-15T17:41:57.951593+00:00"
  }
 ]
