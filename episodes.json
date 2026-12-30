@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-30-playbook-am",
+  "title": "Playbook AM — Wed Dec 30",
+  "description": "Playbook AM: 3,840 years of ICE detention",
+  "path": "episodes/nlpod-2026-12-30-playbook-am.mp3",
+  "length": 4760208,
+  "duration": "00:09:55",
+  "seconds": 595,
+  "pubDate": "Wed, 30 Dec 2026 14:19:48 GMT",
+  "published_utc": "2026-12-30T14:19:48.378261+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-30-pm-pulse",
   "title": "PM Pulse — Wed Dec 30",
   "description": "PM Pulse: The PM Pulse 119",
@@ -427,16 +438,5 @@
   "seconds": 478,
   "pubDate": "Wed, 16 Dec 2026 17:49:10 GMT",
   "published_utc": "2026-12-16T17:49:10.180642+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-playbook-am",
-  "title": "Playbook AM — Wed Dec 16",
-  "description": "Playbook AM: The new Texas playbook",
-  "path": "episodes/nlpod-2026-12-16-playbook-am.mp3",
-  "length": 5538768,
-  "duration": "00:11:32",
-  "seconds": 692,
-  "pubDate": "Wed, 16 Dec 2026 11:06:58 GMT",
-  "published_utc": "2026-12-16T11:06:58.521837+00:00"
  }
 ]
