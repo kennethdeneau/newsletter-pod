@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2026-12-31-pm-pulse",
+  "title": "PM Pulse — Thu Dec 31",
+  "description": "PM Pulse: The PM Pulse 120",
+  "path": "episodes/nlpod-2026-12-31-pm-pulse.mp3",
+  "length": 4573197,
+  "duration": "00:09:32",
+  "seconds": 572,
+  "pubDate": "Thu, 31 Dec 2026 11:06:58 GMT",
+  "published_utc": "2026-12-31T11:06:58.267616+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-30-playbook-am",
   "title": "Playbook AM — Wed Dec 30",
   "description": "Playbook AM: 3,840 years of ICE detention",
@@ -383,60 +394,5 @@
   "seconds": 685,
   "pubDate": "Thu, 17 Dec 2026 11:08:15 GMT",
   "published_utc": "2026-12-17T11:08:15.825456+00:00"
- },
- {
-  "guid": "nlpod-2026-12-17-pm-pulse",
-  "title": "PM Pulse — Thu Dec 17",
-  "description": "PM Pulse: The PM Pulse 111",
-  "path": "episodes/nlpod-2026-12-17-pm-pulse.mp3",
-  "length": 5205645,
-  "duration": "00:10:51",
-  "seconds": 651,
-  "pubDate": "Thu, 17 Dec 2026 10:58:54 GMT",
-  "published_utc": "2026-12-17T10:58:54.040786+00:00"
- },
- {
-  "guid": "nlpod-2026-12-17-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Thu Dec 17",
-  "description": "Punchbowl AM: Congress readies to overturn Trump’s Epstein veto / Inside Congress: Lutnick into the lion’s den",
-  "path": "episodes/nlpod-2026-12-17-morning.mp3",
-  "length": 12586924,
-  "duration": "00:26:13",
-  "seconds": 1573,
-  "pubDate": "Thu, 17 Dec 2026 10:10:05 GMT",
-  "published_utc": "2026-12-17T10:10:05.310535+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-pb-pm",
-  "title": "Punchbowl PM — Wed Dec 16",
-  "description": "Punchbowl PM: Is this the end?",
-  "path": "episodes/nlpod-2026-12-16-pb-pm.mp3",
-  "length": 6749713,
-  "duration": "00:14:04",
-  "seconds": 844,
-  "pubDate": "Wed, 16 Dec 2026 22:36:32 GMT",
-  "published_utc": "2026-12-16T22:36:32.317200+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-playbook-pm",
-  "title": "Playbook PM — Wed Dec 16",
-  "description": "Playbook PM: Congress catches up on AI",
-  "path": "episodes/nlpod-2026-12-16-playbook-pm.mp3",
-  "length": 2973264,
-  "duration": "00:06:12",
-  "seconds": 372,
-  "pubDate": "Wed, 16 Dec 2026 19:35:20 GMT",
-  "published_utc": "2026-12-16T19:35:20.917642+00:00"
- },
- {
-  "guid": "nlpod-2026-12-16-pb-midday",
-  "title": "Punchbowl Midday — Wed Dec 16",
-  "description": "Punchbowl Midday: Thune frets on FISA",
-  "path": "episodes/nlpod-2026-12-16-pb-midday.mp3",
-  "length": 3828245,
-  "duration": "00:07:58",
-  "seconds": 478,
-  "pubDate": "Wed, 16 Dec 2026 17:49:10 GMT",
-  "published_utc": "2026-12-16T17:49:10.180642+00:00"
  }
 ]

@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/newsletter-pod/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>PM Pulse — Thu Dec 31</title>
+      <description>PM Pulse: The PM Pulse 120</description>
+      <pubDate>Thu, 31 Dec 2026 11:06:58 GMT</pubDate>
+      <guid isPermaLink="false">nlpod-2026-12-31-pm-pulse</guid>
+      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-31-pm-pulse.mp3" length="4573197" type="audio/mpeg"/>
+      <itunes:duration>00:09:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Playbook AM — Wed Dec 30</title>
       <description>Playbook AM: 3,840 years of ICE detention</description>
       <pubDate>Wed, 30 Dec 2026 14:19:48 GMT</pubDate>
@@ -332,51 +341,6 @@
       <guid isPermaLink="false">nlpod-2026-12-17-playbook-am</guid>
       <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-17-playbook-am.mp3" length="5477328" type="audio/mpeg"/>
       <itunes:duration>00:11:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>PM Pulse — Thu Dec 17</title>
-      <description>PM Pulse: The PM Pulse 111</description>
-      <pubDate>Thu, 17 Dec 2026 10:58:54 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-17-pm-pulse</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-17-pm-pulse.mp3" length="5205645" type="audio/mpeg"/>
-      <itunes:duration>00:10:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning: Punchbowl AM + Inside Congress — Thu Dec 17</title>
-      <description>Punchbowl AM: Congress readies to overturn Trump’s Epstein veto / Inside Congress: Lutnick into the lion’s den</description>
-      <pubDate>Thu, 17 Dec 2026 10:10:05 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-17-morning</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-17-morning.mp3" length="12586924" type="audio/mpeg"/>
-      <itunes:duration>00:26:13</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl PM — Wed Dec 16</title>
-      <description>Punchbowl PM: Is this the end?</description>
-      <pubDate>Wed, 16 Dec 2026 22:36:32 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-16-pb-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-16-pb-pm.mp3" length="6749713" type="audio/mpeg"/>
-      <itunes:duration>00:14:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Playbook PM — Wed Dec 16</title>
-      <description>Playbook PM: Congress catches up on AI</description>
-      <pubDate>Wed, 16 Dec 2026 19:35:20 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-16-playbook-pm</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-16-playbook-pm.mp3" length="2973264" type="audio/mpeg"/>
-      <itunes:duration>00:06:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Punchbowl Midday — Wed Dec 16</title>
-      <description>Punchbowl Midday: Thune frets on FISA</description>
-      <pubDate>Wed, 16 Dec 2026 17:49:10 GMT</pubDate>
-      <guid isPermaLink="false">nlpod-2026-12-16-pb-midday</guid>
-      <enclosure url="https://kennethdeneau.github.io/newsletter-pod/episodes/nlpod-2026-12-16-pb-midday.mp3" length="3828245" type="audio/mpeg"/>
-      <itunes:duration>00:07:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
