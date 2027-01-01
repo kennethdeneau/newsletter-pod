@@ -1,5 +1,16 @@
 [
  {
+  "guid": "nlpod-2027-01-01-playbook-am",
+  "title": "Playbook AM — Fri Jan 1",
+  "description": "Playbook AM: Special edition: POLITICO turns 20",
+  "path": "episodes/nlpod-2027-01-01-playbook-am.mp3",
+  "length": 8372687,
+  "duration": "00:17:27",
+  "seconds": 1047,
+  "pubDate": "Fri, 01 Jan 2027 14:03:42 GMT",
+  "published_utc": "2027-01-01T14:03:42.859254+00:00"
+ },
+ {
   "guid": "nlpod-2026-12-31-playbook-am",
   "title": "Playbook AM — Thu Dec 31",
   "description": "Playbook AM: Democrats have deal-breakers for 2028. Republicans don’t.",
@@ -328,71 +339,5 @@
   "seconds": 448,
   "pubDate": "Fri, 18 Dec 2026 18:44:12 GMT",
   "published_utc": "2026-12-18T18:44:12.546657+00:00"
- },
- {
-  "guid": "nlpod-2026-12-18-playbook-am",
-  "title": "Playbook AM — Fri Dec 18",
-  "description": "Playbook AM: The long tail of Trump’s veto",
-  "path": "episodes/nlpod-2026-12-18-playbook-am.mp3",
-  "length": 5994384,
-  "duration": "00:12:29",
-  "seconds": 749,
-  "pubDate": "Fri, 18 Dec 2026 11:07:39 GMT",
-  "published_utc": "2026-12-18T11:07:39.563363+00:00"
- },
- {
-  "guid": "nlpod-2026-12-18-pm-pulse",
-  "title": "PM Pulse — Fri Dec 18",
-  "description": "PM Pulse: The PM Pulse 112",
-  "path": "episodes/nlpod-2026-12-18-pm-pulse.mp3",
-  "length": 4739661,
-  "duration": "00:09:52",
-  "seconds": 592,
-  "pubDate": "Fri, 18 Dec 2026 10:58:29 GMT",
-  "published_utc": "2026-12-18T10:58:29.402512+00:00"
- },
- {
-  "guid": "nlpod-2026-12-18-morning",
-  "title": "Morning: Punchbowl AM + Inside Congress — Fri Dec 18",
-  "description": "Punchbowl AM: Congress is still here! / Inside Congress: GOP’s break with Trump fuels Dem oversight",
-  "path": "episodes/nlpod-2026-12-18-morning.mp3",
-  "length": 9711724,
-  "duration": "00:20:14",
-  "seconds": 1214,
-  "pubDate": "Fri, 18 Dec 2026 10:06:09 GMT",
-  "published_utc": "2026-12-18T10:06:09.868435+00:00"
- },
- {
-  "guid": "nlpod-2026-12-17-pb-pm",
-  "title": "Punchbowl PM — Thu Dec 17",
-  "description": "Punchbowl PM: Senate tries to step on the gas pedal",
-  "path": "episodes/nlpod-2026-12-17-pb-pm.mp3",
-  "length": 6096913,
-  "duration": "00:12:42",
-  "seconds": 762,
-  "pubDate": "Thu, 17 Dec 2026 22:17:46 GMT",
-  "published_utc": "2026-12-17T22:17:46.011030+00:00"
- },
- {
-  "guid": "nlpod-2026-12-17-playbook-pm",
-  "title": "Playbook PM — Thu Dec 17",
-  "description": "Playbook PM: The GOP majority's fizzling finale",
-  "path": "episodes/nlpod-2026-12-17-playbook-pm.mp3",
-  "length": 4181520,
-  "duration": "00:08:43",
-  "seconds": 523,
-  "pubDate": "Thu, 17 Dec 2026 19:33:42 GMT",
-  "published_utc": "2026-12-17T19:33:42.346324+00:00"
- },
- {
-  "guid": "nlpod-2026-12-17-pb-midday",
-  "title": "Punchbowl Midday — Thu Dec 17",
-  "description": "Punchbowl Midday: Lutnick bombs",
-  "path": "episodes/nlpod-2026-12-17-pb-midday.mp3",
-  "length": 4634645,
-  "duration": "00:09:39",
-  "seconds": 579,
-  "pubDate": "Thu, 17 Dec 2026 18:21:43 GMT",
-  "published_utc": "2026-12-17T18:21:43.702147+00:00"
  }
 ]
